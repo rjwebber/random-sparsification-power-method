@@ -1,0 +1,5 @@
+{
+  "source": "work/notre-dame-repaired-scc-preview/references/mixing-certificate-design/certify_hub_1024.py",
+  "original_sha256": "7c7360b5d643881c514485b840b115572c81d2ccfbeea92873fafc4cbe10b89c",
+  "changes": "Only CLI path handling and Graph import replaced by direct model shape/metadata checks; numerical certificate and exact-rational fixture unchanged."
+}

@@ -1,0 +1,41 @@
+\documentclass[10pt,border=2pt]{standalone}
+\usepackage{amsmath,amssymb,bm,tikz,colortbl}
+\usetikzlibrary{arrows.meta,decorations.pathreplacing,calc}
+\definecolor{IBM_blue}{HTML}{648FFF}
+\definecolor{IBM_purple}{HTML}{785EF0}
+\definecolor{IBM_magenta}{HTML}{DC267F}
+\definecolor{IBM_orange}{HTML}{FE6100}
+\definecolor{IBM_yellow}{HTML}{FFB000}
+\begin{document}
+\begin{minipage}{5.125in}
+\centering
+\begin{equation*}
+    \begingroup
+    \delimitershortfall=0pt
+    \setlength{\arraycolsep}{2pt}
+    \renewcommand{\arraystretch}{1.05} \newcommand{\shadeentry}[2]{\cellcolor{IBM_blue!#1}#2}
+    \left[
+    \begin{array}{*{16}{c}}
+        \shadeentry{58}{0.83} & \shadeentry{15}{0.21} & \shadeentry{15}{0.21} &   & \shadeentry{15}{0.21} &   &   &   & \shadeentry{15}{0.21} &   &   &   &   &   &   &   \\
+        \shadeentry{3}{0.04} & \shadeentry{33}{0.47} &   & \shadeentry{8}{0.11} &   & \shadeentry{15}{0.21} &   &   &   & \shadeentry{8}{0.11} &   &   &   &   &   &   \\
+        \shadeentry{3}{0.04} &   & \shadeentry{33}{0.47} & \shadeentry{8}{0.11} &   &   & \shadeentry{8}{0.11} &   &   &   & \shadeentry{15}{0.21} &   &   &   &   &   \\
+          & \shadeentry{10}{0.14} & \shadeentry{10}{0.14} & \shadeentry{35}{0.50} &   &   &   & \shadeentry{8}{0.11} &   &   &   & \shadeentry{8}{0.11} &   &   &   &   \\
+        \shadeentry{3}{0.04} &   &   &   & \shadeentry{33}{0.47} & \shadeentry{15}{0.21} & \shadeentry{8}{0.11} &   &   &   &   &   & \shadeentry{8}{0.11} &   &   &   \\
+          & \shadeentry{3}{0.04} &   &   & \shadeentry{3}{0.04} & \shadeentry{10}{0.14} &   & \shadeentry{2}{0.03} &   &   &   &   &   & \shadeentry{2}{0.03} &   &   \\
+          &   & \shadeentry{10}{0.14} &   & \shadeentry{10}{0.14} &   & \shadeentry{35}{0.50} & \shadeentry{8}{0.11} &   &   &   &   &   &   & \shadeentry{8}{0.11} &   \\
+          &   &   & \shadeentry{10}{0.14} &   & \shadeentry{15}{0.22} & \shadeentry{10}{0.14} & \shadeentry{37}{0.53} &   &   &   &   &   &   &   & \shadeentry{2}{0.03} \\
+        \shadeentry{3}{0.04} &   &   &   &   &   &   &   & \shadeentry{33}{0.47} & \shadeentry{8}{0.11} & \shadeentry{15}{0.21} &   & \shadeentry{8}{0.11} &   &   &   \\
+          & \shadeentry{10}{0.14} &   &   &   &   &   &   & \shadeentry{10}{0.14} & \shadeentry{35}{0.50} &   & \shadeentry{8}{0.11} &   & \shadeentry{8}{0.11} &   &   \\
+          &   & \shadeentry{3}{0.04} &   &   &   &   &   & \shadeentry{3}{0.04} &   & \shadeentry{10}{0.14} & \shadeentry{2}{0.03} &   &   & \shadeentry{2}{0.03} &   \\
+          &   &   & \shadeentry{10}{0.14} &   &   &   &   &   & \shadeentry{10}{0.14} & \shadeentry{15}{0.22} & \shadeentry{37}{0.53} &   &   &   & \shadeentry{2}{0.03} \\
+          &   &   &   & \shadeentry{10}{0.14} &   &   &   & \shadeentry{10}{0.14} &   &   &   & \shadeentry{35}{0.50} & \shadeentry{8}{0.11} & \shadeentry{8}{0.11} &   \\
+          &   &   &   &   & \shadeentry{15}{0.22} &   &   &   & \shadeentry{10}{0.14} &   &   & \shadeentry{10}{0.14} & \shadeentry{37}{0.53} &   & \shadeentry{2}{0.03} \\
+          &   &   &   &   &   & \shadeentry{10}{0.14} &   &   &   & \shadeentry{15}{0.22} &   & \shadeentry{10}{0.14} &   & \shadeentry{37}{0.53} & \shadeentry{2}{0.03} \\
+          &   &   &   &   &   &   & \shadeentry{15}{0.22} &   &   &   & \shadeentry{15}{0.22} &   & \shadeentry{15}{0.22} & \shadeentry{15}{0.22} & \shadeentry{62}{0.88}
+    \end{array}
+    \right]
+    .
+    \endgroup
+    \end{equation*}
+\end{minipage}
+\end{document}

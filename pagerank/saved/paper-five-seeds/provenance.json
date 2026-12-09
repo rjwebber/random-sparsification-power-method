@@ -1,0 +1,25 @@
+{
+  "status": "complete",
+  "profile": "paper-five-seeds",
+  "end": 200000,
+  "burn": 180000,
+  "random_replicates": 5,
+  "trajectories": 96,
+  "files": {
+    "final_errors.csv": {
+      "sha256": "874507db7cfa75e1c51b118507a7c7d009669ec8327af33a98bff21e07cbb5d3",
+      "bytes": 40817,
+      "origin": "work/notre-dame-repaired-scc-long/summary/final_errors.csv"
+    },
+    "postburn_diagnostics.csv": {
+      "sha256": "7e5a2c6350abc082b7e98f0ff2954fa85968d2f24d93c549dc6a17ef3dd02084",
+      "bytes": 13294,
+      "origin": "work/notre-dame-repaired-scc-long/summary/postburn_diagnostics.csv"
+    },
+    "trajectory_errors.csv": {
+      "sha256": "b2469f7f03996e755a630be1af4549313ac5e7f911fbacef3f0e4d380b6847e7",
+      "bytes": 433861,
+      "origin": "work/notre-dame-repaired-scc-long/summary/trajectory_errors.csv"
+    }
+  }
+}

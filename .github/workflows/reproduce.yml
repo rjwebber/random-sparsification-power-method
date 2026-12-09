@@ -1,0 +1,31 @@
+name: Reproduction checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      MPLBACKEND: Agg
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python verify_manifest.py
+      - run: python ising/verify.py
+      - run: python pagerank/prepare_model.py
+      - run: python pagerank/selftest_runner.py
+      - run: python mixing/smoke_test.py
+      - run: python mixing/verify_ising.py
+      - run: python mixing/verify_theta085.py --model pagerank/model
+      - run: python ising/plot.py --l2
+      - run: python pagerank/plot.py

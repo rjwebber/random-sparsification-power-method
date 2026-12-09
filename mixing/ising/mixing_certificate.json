@@ -1,0 +1,23 @@
+{
+  "model": "4x4 periodic nearest-neighbor Ising random-scan heat-bath",
+  "n": 65536,
+  "edges": 32,
+  "beta": "9/20",
+  "field": "1/4",
+  "definition": "min t>=1 with max_x,y ||A^t(:,x)-A^t(:,y)||_1/2 <= 1/2",
+  "integer_mixing_time": 631,
+  "lower_time": 630,
+  "lower_bound": 0.5002354731121132,
+  "upper_time": 631,
+  "upper_bound": 0.4999014393487215,
+  "matrix_error_bound": 3e-15,
+  "trace_power": 200,
+  "trace_upper": 1.8021275106178016,
+  "complement_norm_upper": 0.9499062523804874,
+  "method": "positive orbit trace, block pinching, explicit rank-24 all-pair bound, interval input validation",
+  "assumes_eigensolver_completeness": false,
+  "full_detail_reports": [
+    "rounding_validation.json",
+    "certificate_report.json"
+  ]
+}

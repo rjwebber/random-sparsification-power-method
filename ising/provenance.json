@@ -1,0 +1,17 @@
+{
+  "source_root": "work/replot",
+  "original_source_sha256": {
+    "compression.py": "d1c61b19732975eb0ecd0bacbe01872f6416fb8651145f5aa6e12fd7b6250ac5",
+    "experiments.py": "50a3c090e23ce59128c16f5e5a9fbc9c6adbf2e53ee9a85b0590cf9562155503",
+    "run_all.py": "08311cc234786af90288490996625ea064753dbdd8a85d54a22c4a4d379b231f",
+    "make_plots.py": "b9049b588527424b2434a5d1ddb4f8493f50b223332c50c617702745b9619ae2",
+    "environment.json": "6ba775362fb59dd59041f36d7e265c1a73d080a0e3c23174e290ef77d0fb1ead"
+  },
+  "engine": "Numba experiments.trajectory; unused native_engine prototypes excluded",
+  "packaging_changes": [
+    "Separate model generation and argument parsing from unchanged trajectory numerical loop",
+    "Subset plot program to the Ising comparison, preserving plot helpers and geometry",
+    "Add a configurable portable runner and verification commands",
+    "Retain paper plot geometry; allow extra left margin only if custom smoke-case exponent labels otherwise clip"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "status": "certified",
+  "certified": true,
+  "theta": 1.0,
+  "n": 311369,
+  "seed": 26472,
+  "seed_local": 26472,
+  "seed_global": 26692,
+  "model_hash": "7893ac3f9558b209511723687472cc664e59c732af688c7a3e56778bd533bf85",
+  "graph_scope": "largest SCC of dangling-repaired full P; uniform internal outgoing transitions",
+  "target": "unique stochastic Perron vector of Q",
+  "irreducible": true,
+  "aperiodic": true,
+  "global_unique_stationary": true,
+  "epsilon": 1.951069111191358e-09,
+  "l1_error_bound": 1.951069111191358e-09,
+  "mass": 0.9999999999999959,
+  "support": 311369,
+  "method": "Seed-killed ILU/GMRES occupation solve followed by balanced power refinement",
+  "balanced_refinement_steps": 127,
+  "certificate": {
+    "method": "Fresh balanced incoming residual and certified hub minorization",
+    "measured_l1_residual": 1.3542064021113358e-15,
+    "rounding_allowance": 8.659739592076223e-15,
+    "residual_l1_upper": 1.001394599418756e-14,
+    "mass_error_upper": 4.3298697960381105e-15,
+    "residual_factor_upper": 194834.76168675435,
+    "l1_error_upper": 1.951069111191358e-09,
+    "max_indegree": 187790,
+    "pairwise_sum_depth": 18,
+    "gamma_operations": 26,
+    "hub_certificate_path": "../hub-certificate.json",
+    "hub_certificate_sha256": "38656326f341a3ca0a41c4db5980078fee337a042261c543c4b71bb4d5f899ce",
+    "proof": "||pi-x||1 <= (k/delta)||Qx-x||1 + |sum(x)-1|; solver convergence alone is not used"
+  },
+  "values": {
+    "path": "values.npy",
+    "format": "npy",
+    "sha256": "9702e826e9852d2f0fd1f90a6274df4fa17b097aa2c81039bdfc649c746747be"
+  },
+  "npz": {
+    "path": "reference.npz",
+    "sha256": "72e11831b780db99ef912b26cdb38ab83ea77df8eed50bf9f9439bce1be6ec5a"
+  },
+  "tails": {
+    "8": 0.4672052595641095,
+    "32": 0.33699739129240436,
+    "100": 0.20859548729290045,
+    "320": 0.08843750568027704,
+    "1000": 0.012130158597010386,
+    "3200": 0.0018198426777616082,
+    "10000": 0.0002977600794234701,
+    "32000": 2.7031015418546003e-05
+  },
+  "mass_supports": {
+    "0.9": 281,
+    "0.99": 1076,
+    "0.999": 4881
+  },
+  "mixing_time_upper": 135168,
+  "mixing_time_exact": false,
+  "provenance": {
+    "stationary-candidate.npy": "b7f7c88ac2fa15b0be7c9e9669b320ae48b2105126ede0ba4786f541fb6db035",
+    "occupation.npy": "a9310883853ba3bfee31a8fd0d0ba86501c47031457d7244ecb40f555c4174db",
+    "solver.json": "51891c0842c65043d85e6c26c6a3450cff50c6d013cbe7d9472d3574b3adb473",
+    "finalize_reference.py": "f64240b5d610d36df9811ea5a9e3c770a20087f3b3c18bc25964c4b665ec07a9"
+  }
+}

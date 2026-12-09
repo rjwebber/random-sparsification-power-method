@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "trajectories": 96,
+  "error_rows": 192,
+  "reference_errors": {
+    "0.85": 1.685327303387551e-13,
+    "1.0": 1.951069111191358e-09
+  }
+}

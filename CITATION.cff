@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper when using these experiments."
+title: "Reproducible experiments for A gap between randomized and deterministic sparsification in the power method"
+type: software
+authors:
+  - family-names: Lok
+    given-names: Jackie
+  - family-names: Weare
+    given-names: Jonathan
+  - family-names: Webber
+    given-names: Robert J.
+repository-code: "https://github.com/rjwebber/random-sparsification-power-method"
+abstract: "Ising and PageRank experiments, figure generation, and mixing-time certificates for sparsified power iteration."
+

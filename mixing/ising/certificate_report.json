@@ -1,0 +1,20 @@
+{
+  "n": 24,
+  "computed_residual_frobenius": 1.2762575510890421e-14,
+  "gram_error_bound": 2.8016688308292204e-15,
+  "polar_distance_bound": 1.4008344154146161e-15,
+  "matrix_error_bound": 3e-15,
+  "matmul_error_bound": 9.246231697471598e-15,
+  "residual_eval_error_bound": 1.0415134351156443e-15,
+  "total_residual_bound": 4.054892793100601e-14,
+  "trace_power": 200,
+  "trace_upper": 1.8021275106178016,
+  "remaining_trace_upper": 3.436760362740543e-05,
+  "complement_ceiling": 0.9499062523804874,
+  "t": 631,
+  "rank_upper": 0.4996059285384025,
+  "power_error": 5.117274705024166e-11,
+  "polar_rank_error": 2.801668830901071e-15,
+  "alpha_upper": 0.4999014393487215,
+  "certifies": true
+}

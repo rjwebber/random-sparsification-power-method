@@ -1,0 +1,39 @@
+{
+  "status": "certified",
+  "arithmetic": "Exact Python integers; exact finite-binary-float decoding",
+  "rows": 311369,
+  "coordinates": 7,
+  "mixture_width": 8,
+  "inequalities_checked": 2179583,
+  "W_binary_scale_exponent": 90,
+  "weight_binary_scale_exponent": 139,
+  "coordinate_error_bounds": [
+    3.295447080307862e-09,
+    1.6871530733290252e-08,
+    1.633899019859989e-12,
+    2.716765281742791e-07,
+    2.931341543883354e-07,
+    2.651437151040574e-07,
+    2.3918144031238346e-07
+  ],
+  "coordinate_error_bound_fractions": [
+    "3983951062557819/1208925819614629174706176",
+    "5099107279974081/302231454903657293676544",
+    "2022669016833819/1237940039285380274899124224",
+    "2565912261665213/9444732965739290427392",
+    "1384286905667811/4722366482869645213696",
+    "5008423173403755/18889465931478580854784",
+    "4518009668222745/18889465931478580854784"
+  ],
+  "proof": "For each row, let B_i=b_i*2^e_b and Z_j=W_j*2^e_w, exactly integral. With M=sum B_i>0, the exact convex-mixture error is |Z_j*M-sum B_i*Z_anchor_i|/(M*2^e_w). All inequalities against the supplied binary-rational coordinate bounds are verified by cross-multiplication of Python integers.",
+  "array_sha256": {
+    "W": "2da3a3151069f89c08c97f54f4fb5ac27d76a7c99b204f076284a336b1fde584",
+    "anchors": "cae9d0cb9e8982e8a0e858b8e1f99ecff918b94c4325a8f2b7f0517d40baca2b",
+    "vertices": "73ca366c4209d02d3b8e2e438f2918f1afef8a87ab798616936338983a2bcce7",
+    "weights": "9b77ed19d279056dd887f4738ab21dbad5dad339a7b8188e01c48a2b238e7182"
+  },
+  "source_sha256": {
+    "verify_hull_exact.py": "1f5fb95c1131d65c10873bb2c32bc5731641c4aa92287d74d52240079ff75b8c"
+  },
+  "elapsed_seconds": 1.848317125113681
+}

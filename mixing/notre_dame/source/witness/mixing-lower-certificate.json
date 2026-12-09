@@ -1,0 +1,43 @@
+{
+  "status": "certified",
+  "model_hash": "7893ac3f9558b209511723687472cc664e59c732af688c7a3e56778bd533bf85",
+  "n": 311369,
+  "theta": 1.0,
+  "power": 25757,
+  "starts_local": [
+    26472,
+    242428
+  ],
+  "starts_global": [
+    26692,
+    253644
+  ],
+  "measured_pair_l1_distance": 1.0000101966185855,
+  "exact_pair_l1_distance_lower": 1.0000080485122822,
+  "mixing_time_lower": 25758,
+  "rounding": {
+    "maximum_indegree": 187790,
+    "gamma_operations": 375588,
+    "coefficient_l1_error_fraction": "61/576460752303423488",
+    "beta_fraction": "24037693/576460752279385856",
+    "unit_roundoff": "2^-53",
+    "underflow_operation_allowance": "2^-1074",
+    "signed_forward_l1_error_upper": 2.148071733002458e-06,
+    "proof": "If xhat_(s+1)=fl(Qhat xhat_s), then ||xhat_(s+1)-Q xhat_s||_1 <= beta||xhat_s||_1+underflow. Since ||Q||_1=1 and ||x0||_1=2, the accumulated error is at most T(2 beta+underflow)/(1-T beta). gamma_(2 maxindegree+8) bounds each sparse dot product. The stored-coefficient error eta=max_j |degree(j)*weight(j)-1| is evaluated exactly as a rational."
+  },
+  "fixture": {
+    "status": "passed",
+    "steps": 20,
+    "actual_forward_error": 5.767913205975521e-17,
+    "forward_error_upper": 6.439293542826126e-14
+  },
+  "proof": "For an irreducible column-stochastic Q, alpha1(Q^t) is half the largest pairwise l1 column distance. This pair has exact distance >1 at t=25757, so alpha1(Q^25757)>1/2 and tau_mix(Q)>=25758.",
+  "elapsed_seconds": 51.35722941579297,
+  "replayed_original_probe_exactly": true,
+  "provenance": {
+    "certify_lower.py": "aea33d78de8edcfc1a292a1df5ceb4ac1e51147c187c1525f6365cffc7e40051",
+    "probe_crossing.py": "df4643d909d9ee1518d9c9d737ac2c053068da0e352da2bd951e1773e6c7c31a",
+    "certified-lower-state.npy": "b9dd03842d9230d6e26a7850facd74d817fcbfa8772b614b222787a7250b60b5",
+    "model/Q.npz": "546252105f0c470c549b6f94e772e02bf4366b8530d7ab967b678175ce201ee1"
+  }
+}

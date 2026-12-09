@@ -1,0 +1,42 @@
+{
+  "name": "Notre Dame1999 repaired largest-SCC conditional transition",
+  "n": 311369,
+  "seed_local": 26472,
+  "seed_global": 26692,
+  "raw_graph_sha256": "d4f4916db2b45060d4dde21fca2d6d757f245f4397528f72230eff3bb57e499e",
+  "parent_repaired_P_sha256": "fc03cee816fa03b7f9148a4c9aeb648c7c385d19a98400f0be9b0164ad50f4ca",
+  "audit_Q_sha256": "546252105f0c470c549b6f94e772e02bf4366b8530d7ab967b678175ce201ee1",
+  "global_ids_sha256": "32e55dcb83f779ad50a633ea59c75040d1e8d77ca5e9fa234768b476314c619f",
+  "orientation": "Q[destination,source]",
+  "scope": "largest SCC after redirecting original dangling columns to global seed26692; keep internal edges and renormalize each column uniformly",
+  "matrix_shared_between_thetas": true,
+  "model_hash": "7893ac3f9558b209511723687472cc664e59c732af688c7a3e56778bd533bf85",
+  "status": "validated",
+  "stored_arcs": 1607876,
+  "irreducible": true,
+  "period": 1,
+  "period_witness_global": 0,
+  "max_column_sum_error": 6.661338147750939e-16,
+  "files": {
+    "indices.npy": {
+      "sha256": "861d37ce251c2df78e7373ff0c26cf06162e01b4ef58b03c4f0cf6c08b669cdf",
+      "bytes": 6431632
+    },
+    "global_ids.npy": {
+      "sha256": "32e55dcb83f779ad50a633ea59c75040d1e8d77ca5e9fa234768b476314c619f",
+      "bytes": 2491080
+    },
+    "indptr.npy": {
+      "sha256": "b4493981cc1f952b0ffe4158e955e3397005cf1b55794f4f9433736b04495f7b",
+      "bytes": 2491088
+    },
+    "probabilities.npy": {
+      "sha256": "b506670667ad55d21a7f324a8b0f31569c1902025b96a0fd939f76340dea1a12",
+      "bytes": 12863136
+    },
+    "Q.npz": {
+      "sha256": "546252105f0c470c549b6f94e772e02bf4366b8530d7ab967b678175ce201ee1",
+      "bytes": 1852525
+    }
+  }
+}

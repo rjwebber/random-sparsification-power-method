@@ -1,0 +1,15 @@
+{
+  "matrix_error_upper": 1.137140022576391e-15,
+  "A_l1_error_upper": 1.0107079000230095e-15,
+  "stationary_min_interval": [
+    3.0717348558370805e-14,
+    3.071734855837082e-14
+  ],
+  "stationary_relative_error_upper": 2.2751466991685494e-15,
+  "t": 630,
+  "extreme_pair_tv": 0.5002354732121133,
+  "extreme_pair_tv_lower": 0.5002354731121132,
+  "certifies_matrix_allowance": true,
+  "certifies_stationary_allowance": true,
+  "certifies_lower": true
+}

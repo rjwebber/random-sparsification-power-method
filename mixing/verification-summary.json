@@ -1,0 +1,68 @@
+{
+  "ising": {
+    "mixing_time": 631,
+    "lower_at_630": 0.5002354731121132,
+    "upper_at_631": 0.4999014393487215,
+    "trace_recomputed": false,
+    "ritz_candidates_recomputed": false,
+    "mode": "frozen-trace recheck"
+  },
+  "notre_dame": {
+    "level": "cached",
+    "exact_mixing_time": 25758,
+    "lower_at_25757": 0.500004024256141,
+    "upper_at_25758": 0.4999946569102876,
+    "forward_propagations_recomputed": false,
+    "residuals_and_exact_hull_recomputed": false,
+    "artifact_manifest_sha256": "9d7675fc4881d69b32272d27398b20c76183bbdc087b44e7fb8251deba6827e5",
+    "report": "notre-dame-exact-mixing/exact-mixing-certificate.json"
+  },
+  "hub": {
+    "status": "certified",
+    "model_hash": "7893ac3f9558b209511723687472cc664e59c732af688c7a3e56778bd533bf85",
+    "n": 311369,
+    "arcs": 1607876,
+    "k": 1024,
+    "hub_local": 26472,
+    "hub_global": 26692,
+    "min_computed": 0.005255735639401597,
+    "delta_lower": 0.005255735635339737,
+    "worst_start_local": 242428,
+    "worst_start_global": 253644,
+    "stationary_residual_factor_upper": 194834.76168675435,
+    "stationary_error_formula": "||pi-x||1 <= factor*||Qx-x||1 + |sum(x)-1|",
+    "normalization_note": "Formula holds for any finite real x; add a certified upper bound for mass difference. In particular, exact unitmass needs no extra term.",
+    "mixing_time_upper": 135168,
+    "blocks": 132,
+    "block_contraction_upper": 0.9947442643646603,
+    "repeated_contraction_upper": 0.4987817673132694,
+    "repeated_contraction_exact_fraction_verified": true,
+    "rounding": {
+      "unit_roundoff": 1.1102230246251565e-16,
+      "gamma_operations": 3399,
+      "gamma": 3.7736480607023313e-13,
+      "scalar_relative_lower_factor": 0.9999999992271569,
+      "underflow_allowance": 1.719633e-317,
+      "proof": "Positive dot products satisfy fhat_(t+1)<=(1+gamma)Q.T fhat_t+degree*eta. Thus exactf_k>=(1+gamma)^(-k)fhat_k-k*degree*eta. The factor1-2k*gamma is a conservative scalar lower bound."
+    },
+    "fixture": {
+      "status": "passed",
+      "fixture": "exact-rational fourstate uniform-column aperiodic chain",
+      "steps": 20
+    },
+    "elapsed_seconds": 2.130467457929626,
+    "backward_values": {
+      "path": "backward-hub-1024.npy",
+      "sha256": "3f0d510f74362f6cef0dab5f17ab72327cc13b58f624cfe575c0ca7ba91a5be8"
+    },
+    "proof": "The certified common mass delta at the hub implies alpha1(Q^k)<=1-delta. For e=x-(sumx)pi, zero-mass contractivity and telescoping give delta||e||1<=||(I-Q^k)x||1<=k||(I-Q)x||1. Finally add|sumx-1|."
+  },
+  "source_syntax_checks": 22,
+  "full_regeneration_run_in_packaging": false,
+  "smoke_checks": {
+    "exact_hitting_cases": 8,
+    "signed_roundoff_fixture": "passed",
+    "lazy_four_cycle": "passed",
+    "theta085_full_graph_support_certificate": "passed"
+  }
+}

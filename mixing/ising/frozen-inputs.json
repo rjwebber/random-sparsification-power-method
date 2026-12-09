@@ -1,0 +1,26 @@
+{
+  "S_ising4.npz": {
+    "sha256": "625c5dfa02b004db7ab1525997383eb979af1e993a229731803b1ff915128785",
+    "bytes": 2890132
+  },
+  "trace_probe.npz": {
+    "sha256": "7bc10f324daa2942d7609a65e7203115da35653fba51d7ac5d87c8602bdd1490",
+    "bytes": 3972
+  },
+  "stationary.npy": {
+    "sha256": "984fac9be5725dbbd808bc5d04e0731c709bbe101dc2498bac09311cad13937a",
+    "bytes": 524416
+  },
+  "spatial_orbits.npz": {
+    "sha256": "2f92cc377533046ec838bf8c9e79e618aa5d1eb4529844acff1069613c5c3507",
+    "bytes": 270510
+  },
+  "A_ising4.npz": {
+    "sha256": "43e7925234a604a8ff3ca547fbd93a56718113a3dce2fe02b427aa181cacac1e",
+    "bytes": 2889137
+  },
+  "eigen_probe.npz": {
+    "sha256": "7aad4a67effdc21e2048455c4738a3df5eaefd5a8aec021dba77237b4b4d8e8f",
+    "bytes": 12584056
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "format": "concatenated gzip tar parts",
+  "archive_sha256": "5e9a33ad8b5a6ff8db056e50e9cb12974b2d2b7a44640398cf2480c43765aa29",
+  "parts": [
+    {
+      "file": "notre-dame-certificate.tar.gz",
+      "bytes": 42068071,
+      "sha256": "5e9a33ad8b5a6ff8db056e50e9cb12974b2d2b7a44640398cf2480c43765aa29"
+    }
+  ],
+  "members": {
+    "landmarks/columns-011000.npy": {
+      "sha256": "146c4d08afdd777242476a4c9d1f8d83daacaac5a84478be9625f379f30ff3cb",
+      "bytes": 149457248
+    },
+    "landmarks/landmarks.npy": {
+      "sha256": "d3013436cd049296e4813d8e4a85af525f0e9e169b10f07522aadc798aa87289",
+      "bytes": 608
+    },
+    "spectral/hull-enclosure.npz": {
+      "sha256": "fe641010fb2f9b9c2fffb4ea74f82ac9f1e14d1b888d17357a161c79f4906c16",
+      "bytes": 29892528
+    },
+    "spectral/lowrank-model.npz": {
+      "sha256": "41953d99d3af5c3dddec8160f7ae253c632edc4ff6bb893cb91a674319c33459",
+      "bytes": 37365300
+    },
+    "strategy/killed-survival-4096-C32.npy": {
+      "sha256": "7d18061ee70dcd68b36e0ba828611bd5adbc5734f82452a0707227c944fea22f",
+      "bytes": 2491080
+    },
+    "strategy/landmarks-32.npy": {
+      "sha256": "194367e6f6dcc4145f2e8e2a98cbb8f183260ec4d187cc3db86d20234133cc17",
+      "bytes": 384
+    },
+    "witness/certified-lower-state.npy": {
+      "sha256": "b9dd03842d9230d6e26a7850facd74d817fcbfa8772b614b222787a7250b60b5",
+      "bytes": 2491080
+    },
+    "witness/witness-before-crossing.npy": {
+      "sha256": "b9dd03842d9230d6e26a7850facd74d817fcbfa8772b614b222787a7250b60b5",
+      "bytes": 2491080
+    }
+  },
+  "model_hash": "7893ac3f9558b209511723687472cc664e59c732af688c7a3e56778bd533bf85"
+}

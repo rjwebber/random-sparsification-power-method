@@ -1,0 +1,26 @@
+{
+  "manuscript_sha256": "b766af9405d3b19022837ddfe516af45622ab48c913ab7b8439bd07d7d4d7ac7",
+  "source": "Overleaf source export downloaded 2026-12-09, after requested prose corrections",
+  "figures": [
+    {
+      "figure": 1,
+      "label": "fig:fillin-minimal-bars",
+      "drawing_sha256": "7012efb1e5a12134f0893ba3af24bc45c4af6b1b8592c0ec234c8c39ef33656c"
+    },
+    {
+      "figure": 2,
+      "label": "fig:ising_glauber_matrix",
+      "drawing_sha256": "fc1f479e9f27afc16242e80313d8abb42a510767d5971194909e6d13dc28dcc0"
+    },
+    {
+      "figure": 5,
+      "label": "fig:deterministic_counterexample",
+      "drawing_sha256": "fb51352fa221ec986c2169854ba285e1e06836964f57808dacb7c7a350656250"
+    },
+    {
+      "figure": 6,
+      "label": "fig:random_walk",
+      "drawing_sha256": "9f5daed434fde67d26fa94380db8835083cbe1febff8811640bafc22dcfb0de7"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "origin": "work/notre-dame-exact-mixing",
+  "original_files": {
+    "certify_exact.py": {
+      "sha256": "dfb473a13faaf295dc8ffe9e93cddc3f29b759e5d2e52c746d0e3e7fc5bcb0f2",
+      "bytes": 10396
+    },
+    "exact-mixing-certificate.json": {
+      "sha256": "a405a6cf4bd7f52df7f4f1c88fb65c3bb93e0c9e669d1cfd39bd0fe5179413f4",
+      "bytes": 4341
+    },
+    "landmarks/columns-011000.npy": {
+      "sha256": "146c4d08afdd777242476a4c9d1f8d83daacaac5a84478be9625f379f30ff3cb",
+      "bytes": 149457248
+    },
+    "landmarks/fast_product.py": {
+      "sha256": "bd37d234c3be236be84f3804dc1fa3e8340c7438f3170e768d7fb81034f323f4",
+      "bytes": 1272
+    },
+    "landmarks/forward.py": {
+      "sha256": "14c3477e012d41fce04cb3904c838cf0ba04752388d9ba8711445d4fd912b5be",
+      "bytes": 2847
+    },
+    "landmarks/landmarks.npy": {
+      "sha256": "d3013436cd049296e4813d8e4a85af525f0e9e169b10f07522aadc798aa87289",
+      "bytes": 608
+    },
+    "spectral/README.md": {
+      "sha256": "00f51d9f41e875fa1fbab8809591fb1a788d77266efd268b8aa61986df405c70",
+      "bytes": 3635
+    },
+    "spectral/build_lowrank.py": {
+      "sha256": "f90f1690f896ae68eeae2ec97eb96ed7895cd34e4dca4d11753d110ad2eb8a57",
+      "bytes": 7536
+    },
+    "spectral/certify_lowrank.py": {
+      "sha256": "3e5c7f2398f7cf68bf53838a134bfc5739b4c6ca10f8cc179b8e3440e38882d4",
+      "bytes": 7725
+    },
+    "spectral/hull-enclosure.npz": {
+      "sha256": "fe641010fb2f9b9c2fffb4ea74f82ac9f1e14d1b888d17357a161c79f4906c16",
+      "bytes": 29892528
+    },
+    "spectral/lowrank-model.json": {
+      "sha256": "3942942767d91e9f20552dca7cfe670c38131fd66df0664bbdb46d139dcab8b3",
+      "bytes": 3187
+    },
+    "spectral/lowrank-model.npz": {
+      "sha256": "41953d99d3af5c3dddec8160f7ae253c632edc4ff6bb893cb91a674319c33459",
+      "bytes": 37365300
+    },
+    "strategy/certify_landmarks.py": {
+      "sha256": "aea5221d3be58a23305622a61d73a4afb96654b786b658eaa75bc9ae923889be",
+      "bytes": 2466
+    },
+    "strategy/killed-survival-4096-C32.npy": {
+      "sha256": "7d18061ee70dcd68b36e0ba828611bd5adbc5734f82452a0707227c944fea22f",
+      "bytes": 2491080
+    },
+    "strategy/landmark-certificate-C32.json": {
+      "sha256": "c9249dd980f1923dd9cd6c846ac6e561f9363be9c89422c5bf5e6e216cad219f",
+      "bytes": 1430
+    },
+    "strategy/landmark-residual-proof.md": {
+      "sha256": "018f9b373ab5aa451a86a0eb0c7bba36ac1f523088024014b5e38fc76af2d548",
+      "bytes": 2135
+    },
+    "strategy/landmarks-32.npy": {
+      "sha256": "194367e6f6dcc4145f2e8e2a98cbb8f183260ec4d187cc3db86d20234133cc17",
+      "bytes": 384
+    },
+    "witness/anchor-diameter-exact-integer-certificate.json": {
+      "sha256": "cc50ef763a14b60a3cd49c68ea4e5b4137531eefbf7331c1493e083b1b5f623f",
+      "bytes": 13872
+    },
+    "witness/certified-lower-state.npy": {
+      "sha256": "b9dd03842d9230d6e26a7850facd74d817fcbfa8772b614b222787a7250b60b5",
+      "bytes": 2491080
+    },
+    "witness/certify_lower.py": {
+      "sha256": "aea33d78de8edcfc1a292a1df5ceb4ac1e51147c187c1525f6365cffc7e40051",
+      "bytes": 4842
+    },
+    "witness/hitting-lowrank-bound-audit.md": {
+      "sha256": "9945eee87eb13e4f063a99493e231ac9f8a4c55b47a920e9ef40920904e246a1",
+      "bytes": 3609
+    },
+    "witness/hitting-lowrank-fixture.json": {
+      "sha256": "f6a657a5e94a2ffc4740482a77aa95454dc8e7a69acd86d3e6a0b2b96ecbf1c4",
+      "bytes": 5356
+    },
+    "witness/hull-exact-integer-certificate.json": {
+      "sha256": "b2eee4328d3252b0f73d630798f59e173a02eaa42ea8c559f9039c55e2bbc878",
+      "bytes": 1698
+    },
+    "witness/mixing-lower-certificate.json": {
+      "sha256": "a81f9060283d6bd2feb7f0b1fcf546178d9ae580d5603c2f815cbc64bceb67c4",
+      "bytes": 2043
+    },
+    "witness/probe_crossing.py": {
+      "sha256": "df4643d909d9ee1518d9c9d737ac2c053068da0e352da2bd951e1773e6c7c31a",
+      "bytes": 1329
+    },
+    "witness/verify_anchor_diameter_exact.py": {
+      "sha256": "cf359486880685314935220db4dfb77969dae798a1216b85573063ca69f5ecea",
+      "bytes": 3747
+    },
+    "witness/verify_hitting_lowrank_bound.py": {
+      "sha256": "fe0c567fef1a78f1f04fa7dd982849dfc8720c578fb1ba02203618d93a59aee7",
+      "bytes": 4666
+    },
+    "witness/verify_hull_exact.py": {
+      "sha256": "1f5fb95c1131d65c10873bb2c32bc5731641c4aa92287d74d52240079ff75b8c",
+      "bytes": 3652
+    },
+    "witness/witness-before-crossing.npy": {
+      "sha256": "b9dd03842d9230d6e26a7850facd74d817fcbfa8772b614b222787a7250b60b5",
+      "bytes": 2491080
+    }
+  },
+  "metadata_sanitization": "Historical absolute path label in mixing-lower-certificate.json replaced by model/Q.npz; all numerical fields and all verifier sources unchanged."
+}

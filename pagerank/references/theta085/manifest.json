@@ -1,0 +1,55 @@
+{
+  "status": "certified",
+  "certified": true,
+  "theta": 0.85,
+  "seed": 26472,
+  "seed_local": 26472,
+  "seed_global": 26692,
+  "n": 311369,
+  "model_hash": "7893ac3f9558b209511723687472cc664e59c732af688c7a3e56778bd533bf85",
+  "graph_scope": "largest SCC of repaired fullP; direct uniform internal outgoing transitions",
+  "iterations": 160,
+  "elapsed_seconds": 0.771706625004299,
+  "epsilon": 1.685327303387551e-13,
+  "l1_error_bound": 1.685327303387551e-13,
+  "mass": 0.9999999999998997,
+  "support": 311369,
+  "certificate": {
+    "method": "fresh balanced incoming dot sums with gamma(depth+8) roundoff bound",
+    "exact_theta": "17/20",
+    "exact_reset": "3/20",
+    "measured_l1_residual": 1.6620169958737586e-14,
+    "rounding_allowance": 8.659739592075669e-15,
+    "residual_l1_upper": 2.5279909550813258e-14,
+    "l1_error_upper": 1.685327303387551e-13,
+    "max_indegree": 187790,
+    "pairwise_sum_depth": 18,
+    "proof": "||v-x||1 <= ||(17/20)Qx+(3/20)e_seed-x||1/(3/20); no empirical-convergence substitution"
+  },
+  "values": {
+    "path": "values.npy",
+    "format": "npy",
+    "sha256": "019287f4e31f48e61a854148745248e40652d63cec7c32333d71a54f851ab223"
+  },
+  "npz": {
+    "path": "reference.npz",
+    "sha256": "684ef7dfcf5c8fc2ad30ae765c8a6f08890e0368856e4f62a018b36cff2f626b"
+  },
+  "tails": {
+    "8": 0.29630365845138545,
+    "32": 0.23634444558789153,
+    "100": 0.10325067360502277,
+    "320": 0.018320859264775363,
+    "1000": 0.0025048438384845046,
+    "3200": 0.0003639981550836353,
+    "10000": 3.6151305628390685e-05,
+    "32000": 3.306068979614165e-06
+  },
+  "mass_supports": {
+    "0.9": 102,
+    "0.99": 442,
+    "0.999": 1756
+  },
+  "mixing_time_upper": 5,
+  "mixing_time_exact": false
+}

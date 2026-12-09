@@ -1,0 +1,40 @@
+\documentclass[10pt,border=2pt]{standalone}
+\usepackage{amsmath,amssymb,bm,tikz,colortbl}
+\usetikzlibrary{arrows.meta,decorations.pathreplacing,calc}
+\definecolor{IBM_blue}{HTML}{648FFF}
+\definecolor{IBM_purple}{HTML}{785EF0}
+\definecolor{IBM_magenta}{HTML}{DC267F}
+\definecolor{IBM_orange}{HTML}{FE6100}
+\definecolor{IBM_yellow}{HTML}{FFB000}
+\begin{document}
+\begin{minipage}{5.125in}
+\centering
+\begin{tikzpicture}[x=1in,y=1in,font=\normalsize,
+        block/.style={rounded corners=5pt,minimum height=.60in,
+                      inner sep=0pt,line width=.8pt,align=center},
+        flow/.style={-{Latex[length=2mm,width=1.5mm]},
+                     draw=black!65,line width=.75pt},
+        probability/.style={fill=white,inner sep=2pt,text=black}]
+        \path[use as bounding box] (0,.65) rectangle (5.125,2.02);
+
+        \node[block,minimum width=1.50in,draw=IBM_blue,
+              fill=IBM_blue!9] (left) at (.95,1.05) {$r$ states};
+        \node[block,minimum width=1.55in,draw=black!40,
+              fill=black!4] (gate) at (2.95,1.05) {$q$ gateway states};
+        \node[circle,draw=IBM_magenta,fill=IBM_magenta!10,
+              line width=1pt,minimum size=.60in,inner sep=0pt]
+              (target) at (4.55,1.05) {state $n$};
+
+        \draw[flow] (.55,1.35)
+            .. controls (.20,1.98) and (1.70,1.98) .. (1.35,1.35);
+        \node[probability] at (.95,1.86) {$1/2$};
+        \draw[flow] (left.east) -- node[above=3pt,text=black] {$1/2$}
+            (gate.west);
+        \draw[flow] (gate.east) -- node[above=3pt,text=black] {$1$}
+            (target.west);
+        \draw[flow] (target.35)
+            .. controls (5.09,1.45) and (5.09,.65) .. (target.-35);
+        \node[probability] at (5.00,1.05) {$1$};
+    \end{tikzpicture}
+\end{minipage}
+\end{document}

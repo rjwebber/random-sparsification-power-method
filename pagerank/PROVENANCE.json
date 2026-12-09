@@ -1,0 +1,55 @@
+{
+  "model_hash": "7893ac3f9558b209511723687472cc664e59c732af688c7a3e56778bd533bf85",
+  "graph": "largest SCC AFTER original dangling-to-seed repair; internal uniform outgoing normalization",
+  "original_seed": 26692,
+  "compact_seed": 26472,
+  "scope": "portable derivative of original scientific kernels; source paths are provenance labels, not runtime requirements",
+  "sources": {
+    "compression.py": {
+      "origin": "work/notre-dame-long-comparison/nd_robust_compression.py",
+      "original_sha256": "3bb4ecb93e33a8fca9730ae7190f565d34a7782adc5fde3bedb80e8df36e9236",
+      "packaged_sha256": "3bb4ecb93e33a8fca9730ae7190f565d34a7782adc5fde3bedb80e8df36e9236"
+    },
+    "nd_scc_model.py": {
+      "origin": "work/notre-dame-repaired-scc-preview/nd_scc_model.py",
+      "original_sha256": "b2871ec17e0283a977556751e55687a4ba19459fbe9d07965302bc8b6c74c34a",
+      "packaged_sha256": "b2871ec17e0283a977556751e55687a4ba19459fbe9d07965302bc8b6c74c34a"
+    },
+    "runner.py": {
+      "origin": "work/notre-dame-scc-ten-seeds-2026-12-09/runner.py",
+      "original_sha256": "e9a9458ee8a00210f39ec630b6fe3d196ca4be58a4430f4ed64ee74611809046",
+      "packaged_sha256": "82f13f42913e519ec7c146ce3515388b2defa56fa898bd305cfc1c9304b632cb"
+    },
+    "selftest_runner.py": {
+      "origin": "work/notre-dame-scc-ten-seeds-2026-12-09/selftest_runner.py",
+      "original_sha256": "08280ce94ca41c261b9f8577a1804a0612fd5c3f0d65e2a2bcb8fe54a0c38bca",
+      "packaged_sha256": "c633db8cc4512f82112655265f01023d0987dd667ec98f4ac5c075d2a9f6683f"
+    },
+    "plot_support.py": {
+      "origin": "work/notre-dame-scc-ten-seeds-2026-12-09/plot_support.py",
+      "original_sha256": "5e091a988fbcd91abb48a8e17fc7d911540eeccbaf545af50e79e7e714b13e0f",
+      "packaged_sha256": "fae8e6e37d34eee96d7ec24ab53f61e355527715d3d00aa89c1ba60409c11f24"
+    },
+    "postprocess.py": {
+      "origin": "work/notre-dame-scc-ten-seeds-2026-12-09/postprocess.py",
+      "original_sha256": "584091c2ec1ac953675a39b67f989ffd7454257abf05ce20cc885e67125e5e8b",
+      "packaged_sha256": "561ebfffd27ac1d9886b89e401877ff6e761d3a88d7d84e270c603fec299e833"
+    },
+    "style.py": {
+      "origin": "work/webbase-2001/plot_webbase.py",
+      "original_sha256": "83e39fa805fe2992240da845b22252c210fca69d9e0b87d98e5330266621d881",
+      "packaged_sha256": "4edf090230f305fcb3c2ad32be8b596b64acbee378fce74a41a2d381287a9248"
+    },
+    "balanced_residual.py": {
+      "origin": "work/notre-dame-preview/build_reference.py",
+      "original_sha256": "9399341a60bd6fabb8584741f8b4fe8ea04ac6eb1ac97bf55cd3ac726d7273aa",
+      "packaged_sha256": "9b362ee22f0113a33be16a48107e62ff06f338621e36c06a2de5db4943d4cdb3"
+    }
+  },
+  "changes": [
+    "local imports and configurable output folders",
+    "command-line profiles preserve original seeds, graph and kernels",
+    "postprocessing no longer requires a second local copy of old trajectories to replay-check them",
+    "saved tables retain their original provenance and frozen reference uncertainties"
+  ]
+}
