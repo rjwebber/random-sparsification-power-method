@@ -82,8 +82,19 @@ not confidence intervals. The ell^1 best m-sparse stochastic baseline is
 `sqrt(sum(v_sorted[m:]**2)+sum(v_sorted[m:])**2/m)`.
 
 `verify.py` checks all 200 saved trajectories, stationarity, detailed balance,
-column sums, seeds, saved ell^1 conversion, and bitwise replays three original
-trajectories through the first 200 iterations. It also checks pivotal support,
+column sums, seeds, and saved ell^1 conversion. It independently regenerates
+both the Gibbs vector and transition matrix and compares them to the frozen
+certified model, with exact sparse indices and a componentwise relative
+roundoff allowance of 64 machine eps (about 1.42e-14), with zero absolute
+tolerance. This accommodates small cross-platform differences in `exp()` and
+positive-sum normalization, rather than changes to the model. The report
+records the actual maximum differences and whether regeneration was bitwise
+identical. This numerical allowance is not used in the mixing-time certificate.
+
+It then replays three original trajectories through the first 200 iterations
+using the frozen original matrix and Gibbs vector from `mixing/ising/`.
+Those replay comparisons remain bitwise exact, separating algorithm and RNG
+checks from model-generation roundoff. It also checks pivotal support,
 mass preservation, and empirical unbiasedness. For the longer original
 compression diagnostic suite, run:
 
@@ -126,6 +137,10 @@ they do not change the iteration or compression loop.
 
 `original-environment.json` records the environment used for the saved runs
 (Python 3.11, NumPy 2.4.6, SciPy 1.17.1, Numba 0.65.1, Matplotlib 3.11.0).
-For bitwise trajectory replay, use that NumPy/Numba pair; other versions may
-produce slightly different floating-point rounding or random trajectories.
-No machine-specific absolute path or precompiled binary is needed.
+For bitwise archived trajectory replay, use that NumPy/Numba pair and the
+frozen original model, as `verify.py` does. Newly generated model floats may
+differ by a few ulps across operating systems or CPU architectures, even with
+the same package versions; freshly generated seeded trajectories need not
+therefore be bitwise identical. The model comparison uses the strict roundoff
+allowance described above. No machine-specific absolute path or precompiled
+binary is needed.

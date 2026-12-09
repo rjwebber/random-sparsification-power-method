@@ -8,7 +8,8 @@ import argparse
 import json
 import hashlib
 import numpy as np
-from model import build_model
+from scipy.sparse import load_npz
+from model import build_model, MODEL_RTOL
 from engine import trajectory
 from compression import compress, seed_compression
 
@@ -18,7 +19,27 @@ ROOT = Path(__file__).resolve().parent
 def verify(data):
     cfg = json.loads((data / "config.json").read_text())
     A, v, observable = build_model()
-    assert np.array_equal(v,np.load(data / "target.npy")), "Gibbs target changed"
+    reference = ROOT.parent / "mixing" / "ising"
+    archived_A = load_npz(reference / "A_ising4.npz").tocsc()
+    archived_v = np.load(reference / "stationary.npy")
+    # Regeneration tests the model independently, while allowing only a tiny
+    # componentwise relative discrepancy from libm/reduction roundoff. Frozen
+    # inputs below keep that discrepancy out of the algorithm/RNG replay.
+    np.testing.assert_array_equal(v.shape, archived_v.shape)
+    np.testing.assert_allclose(v, archived_v, rtol=MODEL_RTOL, atol=0,
+                               err_msg="Regenerated Gibbs vector differs beyond roundoff")
+    np.testing.assert_array_equal(A.indptr, archived_A.indptr)
+    np.testing.assert_array_equal(A.indices, archived_A.indices)
+    np.testing.assert_allclose(A.data, archived_A.data, rtol=MODEL_RTOL, atol=0,
+                               err_msg="Regenerated transition probabilities differ beyond roundoff")
+    np.testing.assert_array_equal(archived_v,np.load(data / "target.npy"))
+    model_comparison = dict(
+        relative_tolerance=float(MODEL_RTOL), absolute_tolerance=0.,
+        target_max_relative_difference=float(np.max(np.abs(v-archived_v)/archived_v)),
+        matrix_max_relative_difference=float(np.max(np.abs(A.data-archived_A.data)/archived_A.data)),
+        target_bitwise_identical=bool(np.array_equal(v,archived_v)),
+        matrix_bitwise_identical=bool(np.array_equal(A.data,archived_A.data)),
+        sparse_index_arrays_bitwise_identical=True)
     column_error = float(np.max(np.abs(A.sum(axis=0)-1)))
     residual = float(np.abs(A @ v-v).sum())
     assert column_error < 1e-14 and residual < 1e-14
@@ -49,14 +70,16 @@ def verify(data):
                     if "l1_error" in record:
                         assert np.array_equal(record["l1_error"],2*result[:,:,1],equal_nan=True)
                 checked+=1
-    # Replay original small-budget trajectories: same input, complete RNG stream,
-    # active-column ordering, and checkpoint errors must match bit for bit.
+    # Replay original small-budget trajectories using the frozen original model.
+    # This isolates algorithm/RNG reproducibility from exp()/sum() differences in
+    # model regeneration. Inputs, stream, ordering, and errors remain bitwise checks.
     replay=[]
     selected=checkpoints[checkpoints<=200]
     for m, run, randomized in [(64,0,False),(64,0,True),(128,1,True)]:
         path=data / f'm{m}_r{run}_{"random" if randomized else "deterministic"}.npz'
         with np.load(path) as record:
-            result, _, mass=trajectory(A.indptr,A.indices,A.data,1.,0,v,observable,
+            result, _, mass=trajectory(archived_A.indptr,archived_A.indices,archived_A.data,
+                                       1.,0,archived_v,observable,
                                        m,int(record["start"]),int(record["seed"]),
                                        randomized,selected,cfg["burn"])
             assert np.array_equal(result,record["result"][:len(selected)],equal_nan=True),path
@@ -73,6 +96,7 @@ def verify(data):
         mean[ix]+=values/trials
     assert np.max(np.abs(mean-y)) < .007
     return dict(status="passed",archived_trajectories_checked=checked,
+                model_comparison=model_comparison,
                 column_mass_error=column_error,stationary_residual_l1=residual,
                 detailed_balance_error=balance_error,bitwise_replay=replay,
                 replay_last_iteration=int(selected[-1]),

@@ -6,7 +6,7 @@ import json
 import time
 import numpy as np
 from engine import trajectory
-from model import build_model
+from model import build_model, MODEL_RTOL
 
 ROOT = Path(__file__).resolve().parent
 WORKER_MODEL = None
@@ -81,8 +81,11 @@ def main():
     if (folder / "checkpoints.npy").exists():
         if not np.array_equal(np.load(folder / "checkpoints.npy"),checkpoints):
             raise RuntimeError("Cached checkpoint schedule differs")
-        if not np.array_equal(np.load(folder / "target.npy"),v):
-            raise RuntimeError("Cached target differs from regenerated Gibbs vector")
+        # Allow only componentwise libm/normalization roundoff when checking a
+        # cache produced on another platform; scientific settings remain exact.
+        np.testing.assert_allclose(np.load(folder / "target.npy"), v,
+                                   rtol=MODEL_RTOL, atol=0,
+                                   err_msg="Cached target differs beyond model-generation roundoff")
     else:
         np.save(folder / "checkpoints.npy",checkpoints)
         np.save(folder / "target.npy",v)

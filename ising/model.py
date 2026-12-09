@@ -5,6 +5,13 @@ import json
 import numpy as np
 from scipy.sparse import coo_matrix, save_npz
 
+# This is a reproducibility tolerance, not a mixing-certificate error bound.
+# The generated floats involve exp(), a 65,536-term positive normalization,
+# and 16 subtractions for a diagonal entry. Accurate libm implementations
+# and NumPy reduction kernels can differ by a few ulps across platforms.
+# 64 eps is a strict componentwise relative allowance (about 1.42e-14).
+MODEL_RTOL = 64 * np.finfo(np.float64).eps
+
 
 def build_model(ell=4, beta=.45, field=.25):
     """Return (A, Gibbs vector, magnetization), using binary spin indexing.
