@@ -76,8 +76,8 @@ Two profiles are kept distinct:
 
 | Profile | Total iterations | Burn-in | Random compression seeds | Status |
 | --- | ---: | ---: | ---: | --- |
-| `paper-five-seeds` | 200,000 | 180,000 | 5 | Saved measurements used by the current manuscript |
-| `ten-seeds` | 200,000 | 100,000 | 10 | Requested replacement experiment; results are not yet substituted in the saved paper figure |
+| `paper-five-seeds` | 200,000 | 180,000 | 5 | Archived former comparison |
+| `ten-seeds` | 200,000 | 100,000 | 10 | Completed; saved measurements used by the current manuscript and default plot |
 
 Both compare theta=0.85 on the left and theta=1 on the right, with the same
 restart vector and budgets. Ten seeds means ten random compression streams,
@@ -88,6 +88,22 @@ The full experiments take hours. The numerical runners preserve the original
 compression algorithms and seed schedules. See [ising/README.md](ising/README.md)
 and [pagerank/README.md](pagerank/README.md) for exact commands, checkpoints,
 averaging windows, output arrays, tie handling, and short smoke runs.
+
+All 176 trajectories in the ten-seed ensemble completed and passed validation.
+The saved tables include both L1 and L2 errors; the first five random seeds
+reproduce the former experiment's final states and random-number states
+bit for bit. The changed averaging window affects the average, not the
+underlying power trajectory.
+
+The remaining initialization bias at theta=1 is bounded by 2.7e-7 in L1 for
+the averaged iterate, uniformly in the sparsity budget. It is below one
+quarter of the smallest plotted mean error; initialization bias at theta=0.85
+is negligible. The [bias calculation](pagerank/bias/README.md) includes a
+quick sum of frozen point certificates and optional full regeneration:
+
+```sh
+python pagerank/bias/certify_average_bias.py
+```
 
 ## Verify the mixing times
 

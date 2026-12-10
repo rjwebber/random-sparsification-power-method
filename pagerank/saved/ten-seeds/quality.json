@@ -1,0 +1,6438 @@
+{
+  "status": "passed",
+  "trajectories": 176,
+  "error_rows": 352,
+  "checks": [
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 106253460
+      },
+      "estimate": "raw",
+      "mass": 1.0000000000317348,
+      "support": 32000,
+      "l1": 1.0246760200823864e-05,
+      "l2": 5.652497834850957e-07
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 106253460
+      },
+      "estimate": "average",
+      "mass": 1.000000000032197,
+      "support": 32014,
+      "l1": 1.0241168823559295e-05,
+      "l2": 5.645645707389907e-07
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 106253460
+      },
+      "estimate": "raw",
+      "mass": 0.999999999979656,
+      "support": 32000,
+      "l1": 9.145162441292003e-06,
+      "l2": 5.760385220215975e-08
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 106253460
+      },
+      "estimate": "average",
+      "mass": 0.9999999999785756,
+      "support": 239908,
+      "l1": 4.289202909109273e-08,
+      "l2": 1.9281790169105358e-10
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 106353463
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999900405,
+      "support": 32000,
+      "l1": 9.191726355085273e-06,
+      "l2": 5.814551441188442e-08
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 106353463
+      },
+      "estimate": "average",
+      "mass": 0.9999999999905952,
+      "support": 239704,
+      "l1": 4.337131275309642e-08,
+      "l2": 2.741480358346842e-10
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 106453466
+      },
+      "estimate": "raw",
+      "mass": 0.999999999981483,
+      "support": 32000,
+      "l1": 9.197257044862927e-06,
+      "l2": 5.6971464434484376e-08
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 106453466
+      },
+      "estimate": "average",
+      "mass": 0.999999999986416,
+      "support": 239686,
+      "l1": 4.275420244430125e-08,
+      "l2": 2.0511137050237504e-10
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 106553469
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999822222,
+      "support": 32000,
+      "l1": 9.167809138949306e-06,
+      "l2": 5.6978436857688816e-08
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 106553469
+      },
+      "estimate": "average",
+      "mass": 0.9999999999839836,
+      "support": 239812,
+      "l1": 4.2867677054124866e-08,
+      "l2": 2.1990476321795762e-10
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 106653472
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999750886,
+      "support": 32000,
+      "l1": 9.240346149566489e-06,
+      "l2": 5.8658026087313516e-08
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 106653472
+      },
+      "estimate": "average",
+      "mass": 0.9999999999852767,
+      "support": 239779,
+      "l1": 4.2519818142420994e-08,
+      "l2": 1.8861217000893852e-10
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 106753475
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999968888,
+      "support": 32000,
+      "l1": 9.22578413484673e-06,
+      "l2": 6.529875855448953e-08
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 106753475
+      },
+      "estimate": "average",
+      "mass": 0.9999999999970483,
+      "support": 239701,
+      "l1": 4.294480869284467e-08,
+      "l2": 2.0823851456947842e-10
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 106853478
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999975309,
+      "support": 32000,
+      "l1": 9.225601623958845e-06,
+      "l2": 5.748509083722851e-08
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 106853478
+      },
+      "estimate": "average",
+      "mass": 1.0000000000009797,
+      "support": 239975,
+      "l1": 4.2578490563110187e-08,
+      "l2": 1.8675970818467386e-10
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 106953481
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999679304,
+      "support": 32000,
+      "l1": 9.165770387310971e-06,
+      "l2": 5.788072630318066e-08
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 106953481
+      },
+      "estimate": "average",
+      "mass": 0.9999999999706898,
+      "support": 239615,
+      "l1": 4.26848647827258e-08,
+      "l2": 1.8818417326478407e-10
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 107053484
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999948094,
+      "support": 32000,
+      "l1": 9.1398448061042e-06,
+      "l2": 5.789836025772247e-08
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 107053484
+      },
+      "estimate": "average",
+      "mass": 0.999999999990738,
+      "support": 239749,
+      "l1": 4.284810935094706e-08,
+      "l2": 1.882850976703945e-10
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 107153487
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999894325,
+      "support": 32000,
+      "l1": 9.167485426128102e-06,
+      "l2": 5.683939559431889e-08
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 107153487
+      },
+      "estimate": "average",
+      "mass": 0.9999999999987076,
+      "support": 239780,
+      "l1": 4.2695490237185455e-08,
+      "l2": 1.891280875594583e-10
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 121253505
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999936007,
+      "support": 32000,
+      "l1": 0.0005888777717311571,
+      "l2": 7.481835504739836e-05
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 121253505
+      },
+      "estimate": "average",
+      "mass": 0.9999999999935261,
+      "support": 32019,
+      "l1": 0.0005888403070092457,
+      "l2": 7.481390379274765e-05
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 121253505
+      },
+      "estimate": "raw",
+      "mass": 1.0000000000095235,
+      "support": 32000,
+      "l1": 7.82796278735071e-05,
+      "l2": 4.949844830810666e-07
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 121253505
+      },
+      "estimate": "average",
+      "mass": 1.0000000000076636,
+      "support": 244960,
+      "l1": 6.099670422100501e-07,
+      "l2": 3.010308626246338e-08
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 121353508
+      },
+      "estimate": "raw",
+      "mass": 1.0000000000098697,
+      "support": 32000,
+      "l1": 7.852922417359068e-05,
+      "l2": 5.557860994737107e-07
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 121353508
+      },
+      "estimate": "average",
+      "mass": 1.000000000007814,
+      "support": 245017,
+      "l1": 1.1877143896405048e-06,
+      "l2": 1.4919754920462052e-07
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 121453511
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999981076,
+      "support": 32000,
+      "l1": 7.899387414561541e-05,
+      "l2": 6.341678318653421e-07
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 121453511
+      },
+      "estimate": "average",
+      "mass": 0.9999999999947559,
+      "support": 245012,
+      "l1": 9.45346509938819e-07,
+      "l2": 1.0054514083968327e-07
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 121553514
+      },
+      "estimate": "raw",
+      "mass": 1.0000000000060296,
+      "support": 32000,
+      "l1": 7.859175374359326e-05,
+      "l2": 6.099006972704676e-07
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 121553514
+      },
+      "estimate": "average",
+      "mass": 1.000000000002212,
+      "support": 245150,
+      "l1": 6.438918136373607e-07,
+      "l2": 3.379544313640767e-08
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 121653517
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999983458,
+      "support": 32000,
+      "l1": 7.857274549161257e-05,
+      "l2": 4.93304290363822e-07
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 121653517
+      },
+      "estimate": "average",
+      "mass": 0.9999999999967877,
+      "support": 245237,
+      "l1": 1.30080580386077e-06,
+      "l2": 1.696562227919086e-07
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 121753520
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999866152,
+      "support": 32000,
+      "l1": 7.759333217468611e-05,
+      "l2": 4.95088088108037e-07
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 121753520
+      },
+      "estimate": "average",
+      "mass": 0.9999999999897837,
+      "support": 245262,
+      "l1": 1.0337162713385902e-06,
+      "l2": 1.175158496488878e-07
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 121853523
+      },
+      "estimate": "raw",
+      "mass": 1.0000000000018525,
+      "support": 32000,
+      "l1": 7.756236779703012e-05,
+      "l2": 5.775647568038816e-07
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 121853523
+      },
+      "estimate": "average",
+      "mass": 0.999999999999917,
+      "support": 245107,
+      "l1": 1.5884088974246675e-06,
+      "l2": 2.2710241073351944e-07
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 121953526
+      },
+      "estimate": "raw",
+      "mass": 1.0000000000070222,
+      "support": 32000,
+      "l1": 7.847161826409931e-05,
+      "l2": 5.130209943428666e-07
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 121953526
+      },
+      "estimate": "average",
+      "mass": 1.0000000000023364,
+      "support": 245060,
+      "l1": 1.0923107435932365e-06,
+      "l2": 1.3171561103920424e-07
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 122053529
+      },
+      "estimate": "raw",
+      "mass": 1.0000000000094857,
+      "support": 32000,
+      "l1": 7.824444161909202e-05,
+      "l2": 4.92665396206254e-07
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 122053529
+      },
+      "estimate": "average",
+      "mass": 1.000000000008759,
+      "support": 245539,
+      "l1": 7.26627909677021e-07,
+      "l2": 5.336203860474468e-08
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 122153532
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999844807,
+      "support": 32000,
+      "l1": 7.792268412266518e-05,
+      "l2": 4.932050711242716e-07
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 122153532
+      },
+      "estimate": "average",
+      "mass": 0.9999999999848119,
+      "support": 244812,
+      "l1": 1.8677382063400403e-06,
+      "l2": 2.913468208210422e-07
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 105571460
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999966167,
+      "support": 10000,
+      "l1": 0.00011415516495577515,
+      "l2": 7.903199118841975e-06
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 105571460
+      },
+      "estimate": "average",
+      "mass": 0.999999999996081,
+      "support": 10004,
+      "l1": 0.00011413445141954842,
+      "l2": 7.896351083031438e-06
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 105571460
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999937949,
+      "support": 10000,
+      "l1": 0.0001042485206926354,
+      "l2": 1.2634111252373508e-06
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 105571460
+      },
+      "estimate": "average",
+      "mass": 0.9999999999952143,
+      "support": 171796,
+      "l1": 6.770292212779917e-07,
+      "l2": 5.0772639544872186e-09
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 105671463
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999996272,
+      "support": 10000,
+      "l1": 0.00010548134358317057,
+      "l2": 1.2667128341053995e-06
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 105671463
+      },
+      "estimate": "average",
+      "mass": 0.9999999999990925,
+      "support": 171420,
+      "l1": 6.736082766599256e-07,
+      "l2": 4.263766076668964e-09
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 105771466
+      },
+      "estimate": "raw",
+      "mass": 1.0000000000002112,
+      "support": 10000,
+      "l1": 0.00010675150477055154,
+      "l2": 1.3741977626364473e-06
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 105771466
+      },
+      "estimate": "average",
+      "mass": 1.0000000000005784,
+      "support": 171329,
+      "l1": 6.734543253862288e-07,
+      "l2": 4.399013251294849e-09
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 105871469
+      },
+      "estimate": "raw",
+      "mass": 0.999999999999473,
+      "support": 10000,
+      "l1": 0.0001054979355798506,
+      "l2": 1.3117858174027741e-06
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 105871469
+      },
+      "estimate": "average",
+      "mass": 0.9999999999980088,
+      "support": 171603,
+      "l1": 6.71027492705159e-07,
+      "l2": 4.231155229475433e-09
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 105971472
+      },
+      "estimate": "raw",
+      "mass": 0.999999999994959,
+      "support": 10000,
+      "l1": 0.00010478458594155323,
+      "l2": 1.2430162886114653e-06
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 105971472
+      },
+      "estimate": "average",
+      "mass": 0.9999999999973381,
+      "support": 171432,
+      "l1": 6.802590033990732e-07,
+      "l2": 5.809171426586218e-09
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 106071475
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999932345,
+      "support": 10000,
+      "l1": 0.00010695807263377935,
+      "l2": 1.3783634260566086e-06
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 106071475
+      },
+      "estimate": "average",
+      "mass": 0.9999999999958736,
+      "support": 171509,
+      "l1": 6.724558526936578e-07,
+      "l2": 4.709666905421585e-09
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 106171478
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999895959,
+      "support": 10000,
+      "l1": 0.0001062431247144523,
+      "l2": 1.3228363415992282e-06
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 106171478
+      },
+      "estimate": "average",
+      "mass": 0.9999999999917276,
+      "support": 171729,
+      "l1": 6.703598101643801e-07,
+      "l2": 4.1748720341964025e-09
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 106271481
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999944799,
+      "support": 10000,
+      "l1": 0.00010683755506984639,
+      "l2": 1.38443096068751e-06
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 106271481
+      },
+      "estimate": "average",
+      "mass": 0.9999999999970486,
+      "support": 171585,
+      "l1": 6.761218877286783e-07,
+      "l2": 4.235729587141619e-09
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 106371484
+      },
+      "estimate": "raw",
+      "mass": 0.999999999991215,
+      "support": 10000,
+      "l1": 0.00010590645743579151,
+      "l2": 1.266909885112932e-06
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 106371484
+      },
+      "estimate": "average",
+      "mass": 0.9999999999930784,
+      "support": 171295,
+      "l1": 6.753814527629355e-07,
+      "l2": 5.809070624002661e-09
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 106471487
+      },
+      "estimate": "raw",
+      "mass": 1.0000000000082645,
+      "support": 10000,
+      "l1": 0.00010474500503739597,
+      "l2": 1.2525475189306701e-06
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 106471487
+      },
+      "estimate": "average",
+      "mass": 1.000000000009124,
+      "support": 171426,
+      "l1": 6.742132339577625e-07,
+      "l2": 4.500519021089602e-09
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 120571505
+      },
+      "estimate": "raw",
+      "mass": 1.000000000039198,
+      "support": 10000,
+      "l1": 0.009715499281547923,
+      "l2": 0.0017571128944572747
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 120571505
+      },
+      "estimate": "average",
+      "mass": 1.0000000000393723,
+      "support": 10001,
+      "l1": 0.009715477003727418,
+      "l2": 0.0017571106522097488
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 120571505
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999929732,
+      "support": 10000,
+      "l1": 0.0008903378686976148,
+      "l2": 1.057696494726104e-05
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 120571505
+      },
+      "estimate": "average",
+      "mass": 0.9999999999941405,
+      "support": 187883,
+      "l1": 1.00088377144547e-05,
+      "l2": 4.2290680866261644e-07
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 120671508
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999973779,
+      "support": 10000,
+      "l1": 0.000859575368850656,
+      "l2": 9.377409585796481e-06
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 120671508
+      },
+      "estimate": "average",
+      "mass": 0.9999999999982675,
+      "support": 188085,
+      "l1": 1.9416917785138956e-05,
+      "l2": 2.1494374878383024e-06
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 120771511
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999889364,
+      "support": 10000,
+      "l1": 0.0009084710872424291,
+      "l2": 1.5196591152107317e-05
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 120771511
+      },
+      "estimate": "average",
+      "mass": 0.9999999999914968,
+      "support": 188136,
+      "l1": 4.1011773047079465e-05,
+      "l2": 6.564520511050942e-06
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 120871514
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999977328,
+      "support": 10000,
+      "l1": 0.0008711932447601602,
+      "l2": 1.115698571158341e-05
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 120871514
+      },
+      "estimate": "average",
+      "mass": 0.999999999995797,
+      "support": 188043,
+      "l1": 1.753482803905131e-05,
+      "l2": 2.0942627150490635e-06
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 120971517
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999939233,
+      "support": 10000,
+      "l1": 0.0008564695947017066,
+      "l2": 9.612896045384466e-06
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 120971517
+      },
+      "estimate": "average",
+      "mass": 0.9999999999934158,
+      "support": 188557,
+      "l1": 2.1181195234138534e-05,
+      "l2": 2.430707238102563e-06
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 121071520
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999943184,
+      "support": 10000,
+      "l1": 0.0008723843246803471,
+      "l2": 1.1768889773358503e-05
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 121071520
+      },
+      "estimate": "average",
+      "mass": 0.9999999999956829,
+      "support": 188325,
+      "l1": 1.5194708841783153e-05,
+      "l2": 1.472582778106752e-06
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 121171523
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999963791,
+      "support": 10000,
+      "l1": 0.000882623670963557,
+      "l2": 1.0367970366514325e-05
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 121171523
+      },
+      "estimate": "average",
+      "mass": 0.999999999996926,
+      "support": 188443,
+      "l1": 3.764335772661669e-05,
+      "l2": 6.137099881622423e-06
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 121271526
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999985254,
+      "support": 10000,
+      "l1": 0.0008536212765590189,
+      "l2": 9.372495603001984e-06
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 121271526
+      },
+      "estimate": "average",
+      "mass": 0.9999999999993892,
+      "support": 188664,
+      "l1": 1.5548617399979724e-05,
+      "l2": 1.9172218844969007e-06
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 121371529
+      },
+      "estimate": "raw",
+      "mass": 1.0000000000002092,
+      "support": 10000,
+      "l1": 0.0008556126046887817,
+      "l2": 9.576431556931624e-06
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 121371529
+      },
+      "estimate": "average",
+      "mass": 0.9999999999992328,
+      "support": 187999,
+      "l1": 9.753873507959405e-06,
+      "l2": 4.4520564072551015e-07
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 121471532
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999968421,
+      "support": 10000,
+      "l1": 0.0008891996496628897,
+      "l2": 1.212485884167074e-05
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 121471532
+      },
+      "estimate": "average",
+      "mass": 0.9999999999997995,
+      "support": 188494,
+      "l1": 1.1597000629056776e-05,
+      "l2": 9.843641300225293e-07
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 105360660
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999999861,
+      "support": 3200,
+      "l1": 0.0011531120640612053,
+      "l2": 7.85780008901968e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 105360660
+      },
+      "estimate": "average",
+      "mass": 0.9999999999997728,
+      "support": 3209,
+      "l1": 0.0011481537465386396,
+      "l2": 7.775346035001138e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 105360660
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999973543,
+      "support": 3200,
+      "l1": 0.0010012360710665979,
+      "l2": 1.8524355582869326e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 105360660
+      },
+      "estimate": "average",
+      "mass": 0.9999999999986708,
+      "support": 103725,
+      "l1": 6.45431958755927e-06,
+      "l2": 6.137880011524964e-08
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 105460663
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999948307,
+      "support": 3200,
+      "l1": 0.0009713129994369361,
+      "l2": 1.7499402865260045e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 105460663
+      },
+      "estimate": "average",
+      "mass": 0.9999999999957115,
+      "support": 103559,
+      "l1": 6.3886336317632434e-06,
+      "l2": 6.188653515900478e-08
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 105560666
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999959021,
+      "support": 3200,
+      "l1": 0.0009895637950647857,
+      "l2": 1.8102890255061433e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 105560666
+      },
+      "estimate": "average",
+      "mass": 0.9999999999979896,
+      "support": 103730,
+      "l1": 6.478930833626803e-06,
+      "l2": 6.750518293178775e-08
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 105660669
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999994339,
+      "support": 3200,
+      "l1": 0.001002465584378455,
+      "l2": 1.8705420503745066e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 105660669
+      },
+      "estimate": "average",
+      "mass": 0.9999999999994161,
+      "support": 103987,
+      "l1": 6.370864769013693e-06,
+      "l2": 6.222735639409805e-08
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 105760672
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999954877,
+      "support": 3200,
+      "l1": 0.000990810850500514,
+      "l2": 1.7849538163146274e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 105760672
+      },
+      "estimate": "average",
+      "mass": 0.9999999999965378,
+      "support": 103751,
+      "l1": 6.477347727088559e-06,
+      "l2": 6.339005219158563e-08
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 105860675
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999980993,
+      "support": 3200,
+      "l1": 0.000993653249505906,
+      "l2": 1.8083116003144888e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 105860675
+      },
+      "estimate": "average",
+      "mass": 0.9999999999990252,
+      "support": 103660,
+      "l1": 6.443171528895626e-06,
+      "l2": 6.941914422825803e-08
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 105960678
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999963896,
+      "support": 3200,
+      "l1": 0.0010026107494491526,
+      "l2": 1.7998765871373973e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 105960678
+      },
+      "estimate": "average",
+      "mass": 0.9999999999976392,
+      "support": 103688,
+      "l1": 6.397190457517037e-06,
+      "l2": 6.104392919342067e-08
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 106060681
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999952326,
+      "support": 3200,
+      "l1": 0.0009886870164161727,
+      "l2": 1.792945524013968e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 106060681
+      },
+      "estimate": "average",
+      "mass": 0.9999999999958475,
+      "support": 103833,
+      "l1": 6.440593587506764e-06,
+      "l2": 6.178590185282384e-08
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 106160684
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999985071,
+      "support": 3200,
+      "l1": 0.0009925752397119546,
+      "l2": 1.8177161483029377e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 106160684
+      },
+      "estimate": "average",
+      "mass": 1.0000000000002882,
+      "support": 103620,
+      "l1": 6.44637593075624e-06,
+      "l2": 6.356587018142268e-08
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 106260687
+      },
+      "estimate": "raw",
+      "mass": 1.000000000002189,
+      "support": 3200,
+      "l1": 0.0009880127195596921,
+      "l2": 1.891551521770039e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 106260687
+      },
+      "estimate": "average",
+      "mass": 1.0000000000014755,
+      "support": 103628,
+      "l1": 6.4222244755929934e-06,
+      "l2": 6.192632847661662e-08
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 120360705
+      },
+      "estimate": "raw",
+      "mass": 1.0000000000013098,
+      "support": 3200,
+      "l1": 0.12825501948040063,
+      "l2": 0.024871860909351052
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 120360705
+      },
+      "estimate": "average",
+      "mass": 1.000000000000941,
+      "support": 3208,
+      "l1": 0.12825015039687326,
+      "l2": 0.024871976732964013
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 120360705
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999950935,
+      "support": 3200,
+      "l1": 0.005512368035191479,
+      "l2": 0.00010956182822882115
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 120360705
+      },
+      "estimate": "average",
+      "mass": 0.9999999999965322,
+      "support": 123223,
+      "l1": 6.855377728124466e-05,
+      "l2": 3.2067596367378064e-06
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 120460708
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999978875,
+      "support": 3200,
+      "l1": 0.005268770666388536,
+      "l2": 9.076608746505704e-05
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 120460708
+      },
+      "estimate": "average",
+      "mass": 0.9999999999987357,
+      "support": 123386,
+      "l1": 9.080779153171842e-05,
+      "l2": 7.3854054605964335e-06
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 120560711
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999944629,
+      "support": 3200,
+      "l1": 0.005055046744640107,
+      "l2": 8.348785684691088e-05
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 120560711
+      },
+      "estimate": "average",
+      "mass": 0.9999999999960643,
+      "support": 123907,
+      "l1": 9.217768493794296e-05,
+      "l2": 8.371093295279198e-06
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 120660714
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999968138,
+      "support": 3200,
+      "l1": 0.005154871083690088,
+      "l2": 9.247748528591503e-05
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 120660714
+      },
+      "estimate": "average",
+      "mass": 0.9999999999976327,
+      "support": 123406,
+      "l1": 6.945244216867873e-05,
+      "l2": 3.568681620635889e-06
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 120760717
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999964624,
+      "support": 3200,
+      "l1": 0.005234561725607447,
+      "l2": 9.381277746740953e-05
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 120760717
+      },
+      "estimate": "average",
+      "mass": 0.9999999999978417,
+      "support": 123905,
+      "l1": 6.302865069598247e-05,
+      "l2": 3.3099561213008327e-06
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 120860720
+      },
+      "estimate": "raw",
+      "mass": 0.999999999997338,
+      "support": 3200,
+      "l1": 0.0051818829755621455,
+      "l2": 0.00011460803633574939
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 120860720
+      },
+      "estimate": "average",
+      "mass": 0.9999999999980442,
+      "support": 124043,
+      "l1": 8.119245105130829e-05,
+      "l2": 5.264830345048935e-06
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 120960723
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999966687,
+      "support": 3200,
+      "l1": 0.005364581871622404,
+      "l2": 9.87261901141452e-05
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 120960723
+      },
+      "estimate": "average",
+      "mass": 0.9999999999978498,
+      "support": 123960,
+      "l1": 7.950664991452626e-05,
+      "l2": 3.957071504808151e-06
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 121060726
+      },
+      "estimate": "raw",
+      "mass": 0.999999999996341,
+      "support": 3200,
+      "l1": 0.005117607311176341,
+      "l2": 8.873106478074063e-05
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 121060726
+      },
+      "estimate": "average",
+      "mass": 0.9999999999971139,
+      "support": 123206,
+      "l1": 9.748337073969808e-05,
+      "l2": 6.59929818083017e-06
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 121160729
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999958931,
+      "support": 3200,
+      "l1": 0.005444533569831683,
+      "l2": 0.00011388327786393417
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 121160729
+      },
+      "estimate": "average",
+      "mass": 0.9999999999968017,
+      "support": 123219,
+      "l1": 6.277442897538509e-05,
+      "l2": 2.9343802338288052e-06
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 121260732
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999958702,
+      "support": 3200,
+      "l1": 0.005113187821635768,
+      "l2": 9.984358579621815e-05
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 121260732
+      },
+      "estimate": "average",
+      "mass": 0.9999999999967437,
+      "support": 123448,
+      "l1": 9.957959511121579e-05,
+      "l2": 8.718073692656505e-06
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 105292460
+      },
+      "estimate": "raw",
+      "mass": 0.999999999999996,
+      "support": 1000,
+      "l1": 0.006273066464883914,
+      "l2": 0.0004022470627093645
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 105292460
+      },
+      "estimate": "average",
+      "mass": 0.9999999999998639,
+      "support": 1001,
+      "l1": 0.006271169599157514,
+      "l2": 0.00040235658436472884
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 105292460
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999969772,
+      "support": 1000,
+      "l1": 0.007145383839154674,
+      "l2": 0.00022422707358256346
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 105292460
+      },
+      "estimate": "average",
+      "mass": 0.99999999999756,
+      "support": 48005,
+      "l1": 5.174452592021032e-05,
+      "l2": 7.852990106822926e-07
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 105392463
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999963134,
+      "support": 1000,
+      "l1": 0.00690223466071372,
+      "l2": 0.00021600208465299273
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 105392463
+      },
+      "estimate": "average",
+      "mass": 0.999999999997316,
+      "support": 47842,
+      "l1": 5.199265787713443e-05,
+      "l2": 8.37014742636482e-07
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 105492466
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999959849,
+      "support": 1000,
+      "l1": 0.006901262327854326,
+      "l2": 0.00022173450892549586
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 105492466
+      },
+      "estimate": "average",
+      "mass": 0.9999999999975093,
+      "support": 47976,
+      "l1": 5.410895088939568e-05,
+      "l2": 1.2443808436406461e-06
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 105592469
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999963479,
+      "support": 1000,
+      "l1": 0.006929866276907169,
+      "l2": 0.000227707342301948
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 105592469
+      },
+      "estimate": "average",
+      "mass": 0.9999999999975634,
+      "support": 48174,
+      "l1": 5.246170696814036e-05,
+      "l2": 8.376664601130661e-07
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 105692472
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999962883,
+      "support": 1000,
+      "l1": 0.007113463003712432,
+      "l2": 0.00022402938143456302
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 105692472
+      },
+      "estimate": "average",
+      "mass": 0.9999999999974212,
+      "support": 48087,
+      "l1": 5.1787812212923183e-05,
+      "l2": 8.241230311005952e-07
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 105792475
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999964748,
+      "support": 1000,
+      "l1": 0.007124940253284438,
+      "l2": 0.00022993358828229122
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 105792475
+      },
+      "estimate": "average",
+      "mass": 0.9999999999973391,
+      "support": 47833,
+      "l1": 5.2601016292235485e-05,
+      "l2": 8.378922854753246e-07
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 105892478
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999966394,
+      "support": 1000,
+      "l1": 0.0068729010707914125,
+      "l2": 0.0002145878138181532
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 105892478
+      },
+      "estimate": "average",
+      "mass": 0.9999999999975433,
+      "support": 47895,
+      "l1": 5.124561538825595e-05,
+      "l2": 7.927097660672228e-07
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 105992481
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999970651,
+      "support": 1000,
+      "l1": 0.006976332094972962,
+      "l2": 0.0002325380763190203
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 105992481
+      },
+      "estimate": "average",
+      "mass": 0.9999999999980625,
+      "support": 47858,
+      "l1": 5.190292710774948e-05,
+      "l2": 8.169007374295505e-07
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 106092484
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999968001,
+      "support": 1000,
+      "l1": 0.0069862444471711135,
+      "l2": 0.00022161903139538523
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 106092484
+      },
+      "estimate": "average",
+      "mass": 0.9999999999978343,
+      "support": 47939,
+      "l1": 5.203470320234623e-05,
+      "l2": 8.201121725306139e-07
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 106192487
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999957169,
+      "support": 1000,
+      "l1": 0.006976384392924324,
+      "l2": 0.00021827614908355325
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 106192487
+      },
+      "estimate": "average",
+      "mass": 0.9999999999967322,
+      "support": 48297,
+      "l1": 5.128066599293766e-05,
+      "l2": 7.587363670891983e-07
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 120292505
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999997791,
+      "support": 1000,
+      "l1": 0.5118515005218904,
+      "l2": 0.1004251122438563
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 120292505
+      },
+      "estimate": "average",
+      "mass": 0.9999999999994457,
+      "support": 1015,
+      "l1": 0.5118395733439379,
+      "l2": 0.10041850949499412
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 120292505
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999967224,
+      "support": 1000,
+      "l1": 0.039256634757271355,
+      "l2": 0.001627843886012782
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 120292505
+      },
+      "estimate": "average",
+      "mass": 0.9999999999975959,
+      "support": 49996,
+      "l1": 0.0010619017941355113,
+      "l2": 0.00012973715171518983
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 120392508
+      },
+      "estimate": "raw",
+      "mass": 0.999999999996519,
+      "support": 1000,
+      "l1": 0.03903209829326351,
+      "l2": 0.001387481376256657
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 120392508
+      },
+      "estimate": "average",
+      "mass": 0.9999999999973678,
+      "support": 49644,
+      "l1": 0.0007415081403944665,
+      "l2": 5.066046936043677e-05
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 120492511
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999969642,
+      "support": 1000,
+      "l1": 0.04063925632906164,
+      "l2": 0.00156977185181339
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 120492511
+      },
+      "estimate": "average",
+      "mass": 0.9999999999977346,
+      "support": 50475,
+      "l1": 0.000985145347670359,
+      "l2": 0.0001000781927734566
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 120592514
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999958054,
+      "support": 1000,
+      "l1": 0.04008465662236585,
+      "l2": 0.0014865506821408483
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 120592514
+      },
+      "estimate": "average",
+      "mass": 0.9999999999967883,
+      "support": 49768,
+      "l1": 0.001509317382040302,
+      "l2": 0.00023249080398259368
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 120692517
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999962828,
+      "support": 1000,
+      "l1": 0.04425080939095208,
+      "l2": 0.0019781524219489306
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 120692517
+      },
+      "estimate": "average",
+      "mass": 0.9999999999971598,
+      "support": 50405,
+      "l1": 0.0017944007900050477,
+      "l2": 0.0002753702249942986
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 120792520
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999966477,
+      "support": 1000,
+      "l1": 0.04390405438026526,
+      "l2": 0.0024412841868630677
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 120792520
+      },
+      "estimate": "average",
+      "mass": 0.9999999999975201,
+      "support": 49633,
+      "l1": 0.0011277421547682025,
+      "l2": 0.00012896021060841687
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 120892523
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999963618,
+      "support": 1000,
+      "l1": 0.041486469094799125,
+      "l2": 0.0015945412881936056
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 120892523
+      },
+      "estimate": "average",
+      "mass": 0.9999999999972848,
+      "support": 49790,
+      "l1": 0.003663831055493059,
+      "l2": 0.000717945841656179
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 120992526
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999964281,
+      "support": 1000,
+      "l1": 0.04702672971576408,
+      "l2": 0.0026408305984215153
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 120992526
+      },
+      "estimate": "average",
+      "mass": 0.9999999999973854,
+      "support": 49929,
+      "l1": 0.0006700031311628815,
+      "l2": 3.832666339272028e-05
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 121092529
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999959501,
+      "support": 1000,
+      "l1": 0.04489364120940434,
+      "l2": 0.002170727054957495
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 121092529
+      },
+      "estimate": "average",
+      "mass": 0.9999999999968073,
+      "support": 49895,
+      "l1": 0.002229341712288273,
+      "l2": 0.000341330973556463
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 121192532
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999963665,
+      "support": 1000,
+      "l1": 0.04514233078882649,
+      "l2": 0.0026760281831792617
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 121192532
+      },
+      "estimate": "average",
+      "mass": 0.9999999999972342,
+      "support": 50765,
+      "l1": 0.0009915760116564897,
+      "l2": 7.98476226180839e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 105271380
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999999992,
+      "support": 320,
+      "l1": 0.03801866388727848,
+      "l2": 0.0030928441337935353
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 105271380
+      },
+      "estimate": "average",
+      "mass": 0.9999999999996404,
+      "support": 320,
+      "l1": 0.03801866388692944,
+      "l2": 0.003092844133652887
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 105271380
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999963147,
+      "support": 320,
+      "l1": 0.056479117304599424,
+      "l2": 0.0033340014022830203
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 105271380
+      },
+      "estimate": "average",
+      "mass": 0.9999999999972861,
+      "support": 16444,
+      "l1": 0.0004493849965488856,
+      "l2": 1.1553407167505977e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 105371383
+      },
+      "estimate": "raw",
+      "mass": 0.999999999996799,
+      "support": 320,
+      "l1": 0.059824108316364304,
+      "l2": 0.0038281949076962164
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 105371383
+      },
+      "estimate": "average",
+      "mass": 0.9999999999974882,
+      "support": 16538,
+      "l1": 0.0004709861789253874,
+      "l2": 1.2153772740351601e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 105471386
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999964684,
+      "support": 320,
+      "l1": 0.05122589870699581,
+      "l2": 0.0031391945801987034
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 105471386
+      },
+      "estimate": "average",
+      "mass": 0.9999999999972652,
+      "support": 16227,
+      "l1": 0.0004488427315602955,
+      "l2": 1.1623849511086663e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 105571389
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999970991,
+      "support": 320,
+      "l1": 0.05506459008955865,
+      "l2": 0.0032515462311449497
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 105571389
+      },
+      "estimate": "average",
+      "mass": 0.9999999999979778,
+      "support": 16565,
+      "l1": 0.000437419050181352,
+      "l2": 1.1028142357289582e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 105671392
+      },
+      "estimate": "raw",
+      "mass": 0.999999999996761,
+      "support": 320,
+      "l1": 0.05551525784642506,
+      "l2": 0.003334116065026841
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 105671392
+      },
+      "estimate": "average",
+      "mass": 0.9999999999975985,
+      "support": 16347,
+      "l1": 0.0004427689287410321,
+      "l2": 1.1933599519670383e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 105771395
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999966152,
+      "support": 320,
+      "l1": 0.05904545113946846,
+      "l2": 0.0034931443871193952
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 105771395
+      },
+      "estimate": "average",
+      "mass": 0.9999999999973881,
+      "support": 16436,
+      "l1": 0.0004378877267925294,
+      "l2": 1.104012931236285e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 105871398
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999959983,
+      "support": 320,
+      "l1": 0.05883174062629157,
+      "l2": 0.0035038211432185957
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 105871398
+      },
+      "estimate": "average",
+      "mass": 0.9999999999969268,
+      "support": 16164,
+      "l1": 0.00046034102686049437,
+      "l2": 1.2858650298641387e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 105971401
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999968678,
+      "support": 320,
+      "l1": 0.05812766869066328,
+      "l2": 0.0036310714912258144
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 105971401
+      },
+      "estimate": "average",
+      "mass": 0.999999999997755,
+      "support": 16490,
+      "l1": 0.0004436230490048237,
+      "l2": 1.1465936838279534e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 106071404
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999970617,
+      "support": 320,
+      "l1": 0.055434986366894604,
+      "l2": 0.003426194374150396
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 106071404
+      },
+      "estimate": "average",
+      "mass": 0.9999999999979697,
+      "support": 16215,
+      "l1": 0.00043480684049341286,
+      "l2": 1.0643926156158046e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 106171407
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999966828,
+      "support": 320,
+      "l1": 0.056259181603047,
+      "l2": 0.003339217943457669
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 106171407
+      },
+      "estimate": "average",
+      "mass": 0.9999999999976438,
+      "support": 16290,
+      "l1": 0.0004467926403975685,
+      "l2": 1.427225995450764e-05
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 120271425
+      },
+      "estimate": "raw",
+      "mass": 1.000000000000009,
+      "support": 320,
+      "l1": 0.6624031122454568,
+      "l2": 0.13021388210742468
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 120271425
+      },
+      "estimate": "average",
+      "mass": 0.9999999999997681,
+      "support": 320,
+      "l1": 0.6624031122452183,
+      "l2": 0.130213882107307
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 120271425
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999962496,
+      "support": 320,
+      "l1": 0.28037095426490344,
+      "l2": 0.014527294820649538
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 120271425
+      },
+      "estimate": "average",
+      "mass": 0.9999999999974574,
+      "support": 22940,
+      "l1": 0.01376903869215268,
+      "l2": 0.002730098756130528
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 120371428
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999966243,
+      "support": 320,
+      "l1": 0.2371072554360433,
+      "l2": 0.011144874637708795
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 120371428
+      },
+      "estimate": "average",
+      "mass": 0.9999999999973609,
+      "support": 22823,
+      "l1": 0.00997020287357502,
+      "l2": 0.0018071878033123544
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 120471431
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999958912,
+      "support": 320,
+      "l1": 0.2438634773000556,
+      "l2": 0.011713206549275632
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 120471431
+      },
+      "estimate": "average",
+      "mass": 0.9999999999967004,
+      "support": 23102,
+      "l1": 0.013226238285053824,
+      "l2": 0.0023568975811256035
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 120571434
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999957394,
+      "support": 320,
+      "l1": 0.2915757626455779,
+      "l2": 0.019547750657123754
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 120571434
+      },
+      "estimate": "average",
+      "mass": 0.9999999999968777,
+      "support": 23264,
+      "l1": 0.007702329441799927,
+      "l2": 0.0011441450510441497
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 120671437
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999958937,
+      "support": 320,
+      "l1": 0.2367555008777648,
+      "l2": 0.010348120296991092
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 120671437
+      },
+      "estimate": "average",
+      "mass": 0.9999999999968585,
+      "support": 23200,
+      "l1": 0.003008903879311695,
+      "l2": 0.0002696865544576306
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 120771440
+      },
+      "estimate": "raw",
+      "mass": 0.999999999996761,
+      "support": 320,
+      "l1": 0.28763176315557626,
+      "l2": 0.017909236393040352
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 120771440
+      },
+      "estimate": "average",
+      "mass": 0.9999999999973973,
+      "support": 23065,
+      "l1": 0.003890663844863084,
+      "l2": 0.00050158996379751
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 120871443
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999964885,
+      "support": 320,
+      "l1": 0.2354104745537175,
+      "l2": 0.01053310379208005
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 120871443
+      },
+      "estimate": "average",
+      "mass": 0.9999999999971423,
+      "support": 23957,
+      "l1": 0.004017436610468315,
+      "l2": 0.0004662933085977928
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 120971446
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999968686,
+      "support": 320,
+      "l1": 0.2641689801849893,
+      "l2": 0.012420045555720348
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 120971446
+      },
+      "estimate": "average",
+      "mass": 0.9999999999976301,
+      "support": 23800,
+      "l1": 0.008491617073218074,
+      "l2": 0.001359843251137706
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 121071449
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999954676,
+      "support": 320,
+      "l1": 0.24136102604254217,
+      "l2": 0.012028077261183477
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 121071449
+      },
+      "estimate": "average",
+      "mass": 0.9999999999962446,
+      "support": 24128,
+      "l1": 0.015473848628941222,
+      "l2": 0.002784145513185366
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 121171452
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999966597,
+      "support": 320,
+      "l1": 0.24751560347105683,
+      "l2": 0.011055218265307844
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 121171452
+      },
+      "estimate": "average",
+      "mass": 0.9999999999977554,
+      "support": 23284,
+      "l1": 0.008066980572582146,
+      "l2": 0.0013302431513541567
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 105264560
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999999981,
+      "support": 100,
+      "l1": 0.4559882113778175,
+      "l2": 0.09763672295435173
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 105264560
+      },
+      "estimate": "average",
+      "mass": 0.9999999999996182,
+      "support": 100,
+      "l1": 0.45598821137806295,
+      "l2": 0.09763672295467375
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 105264560
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999966083,
+      "support": 100,
+      "l1": 0.3032941567462298,
+      "l2": 0.02180025644300611
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 105264560
+      },
+      "estimate": "average",
+      "mass": 0.9999999999973377,
+      "support": 8471,
+      "l1": 0.0022307810583167918,
+      "l2": 8.962058208823009e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 105364563
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999962618,
+      "support": 100,
+      "l1": 0.2961098212373622,
+      "l2": 0.021294275186858676
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 105364563
+      },
+      "estimate": "average",
+      "mass": 0.9999999999972442,
+      "support": 8569,
+      "l1": 0.002179029138969862,
+      "l2": 8.964725221318639e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 105464566
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999966007,
+      "support": 100,
+      "l1": 0.324112033138905,
+      "l2": 0.023432314115440802
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 105464566
+      },
+      "estimate": "average",
+      "mass": 0.9999999999975125,
+      "support": 8487,
+      "l1": 0.002093558532756056,
+      "l2": 9.203064553732205e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 105564569
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999965431,
+      "support": 100,
+      "l1": 0.30430235562626723,
+      "l2": 0.022211984661501726
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 105564569
+      },
+      "estimate": "average",
+      "mass": 0.9999999999973831,
+      "support": 8693,
+      "l1": 0.0022468074628124906,
+      "l2": 9.386480940604931e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 105664572
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999964391,
+      "support": 100,
+      "l1": 0.3433514082324462,
+      "l2": 0.025449596182130118
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 105664572
+      },
+      "estimate": "average",
+      "mass": 0.9999999999973672,
+      "support": 8476,
+      "l1": 0.0020910567247850666,
+      "l2": 8.762013004213482e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 105764575
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999964626,
+      "support": 100,
+      "l1": 0.3174804670127173,
+      "l2": 0.02290674921099986
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 105764575
+      },
+      "estimate": "average",
+      "mass": 0.9999999999973971,
+      "support": 8473,
+      "l1": 0.0019766391289877646,
+      "l2": 7.463836691468913e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 105864578
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999968133,
+      "support": 100,
+      "l1": 0.3279322689402425,
+      "l2": 0.02482953354796121
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 105864578
+      },
+      "estimate": "average",
+      "mass": 0.9999999999975331,
+      "support": 8409,
+      "l1": 0.0021525873058744665,
+      "l2": 8.444509613793763e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 105964581
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999962137,
+      "support": 100,
+      "l1": 0.30226844382365947,
+      "l2": 0.02184405014361209
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 105964581
+      },
+      "estimate": "average",
+      "mass": 0.9999999999972291,
+      "support": 8517,
+      "l1": 0.002141588147039246,
+      "l2": 8.57984527727364e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 106064584
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999970339,
+      "support": 100,
+      "l1": 0.3104055034061552,
+      "l2": 0.02272201677117768
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 106064584
+      },
+      "estimate": "average",
+      "mass": 0.9999999999977662,
+      "support": 8712,
+      "l1": 0.002126879261693468,
+      "l2": 8.699991236109642e-05
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 106164587
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999966969,
+      "support": 100,
+      "l1": 0.3313443885078165,
+      "l2": 0.02401831407990905
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 106164587
+      },
+      "estimate": "average",
+      "mass": 0.9999999999975494,
+      "support": 8461,
+      "l1": 0.0019865472026029864,
+      "l2": 7.834257905787984e-05
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 120264605
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999999959,
+      "support": 100,
+      "l1": 1.0881599400298623,
+      "l2": 0.19388699759669395
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 120264605
+      },
+      "estimate": "average",
+      "mass": 0.9999999999999276,
+      "support": 135,
+      "l1": 0.8110788351081561,
+      "l2": 0.11008466417941622
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 120264605
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999965624,
+      "support": 100,
+      "l1": 0.5504505989768729,
+      "l2": 0.04026499386235539
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 120264605
+      },
+      "estimate": "average",
+      "mass": 0.9999999999974705,
+      "support": 13302,
+      "l1": 0.015898754502534276,
+      "l2": 0.0026599449380721126
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 120364608
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999967276,
+      "support": 100,
+      "l1": 0.560137400152917,
+      "l2": 0.03706221731800449
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 120364608
+      },
+      "estimate": "average",
+      "mass": 0.999999999997579,
+      "support": 13591,
+      "l1": 0.03238107779153255,
+      "l2": 0.006078983619641716
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 120464611
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999971637,
+      "support": 100,
+      "l1": 0.6148756509719023,
+      "l2": 0.04115911052727344
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 120464611
+      },
+      "estimate": "average",
+      "mass": 0.9999999999979859,
+      "support": 13573,
+      "l1": 0.015207386201061417,
+      "l2": 0.0026109242801935243
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 120564614
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999968213,
+      "support": 100,
+      "l1": 0.5869632213363737,
+      "l2": 0.03998444230870489
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 120564614
+      },
+      "estimate": "average",
+      "mass": 0.999999999997536,
+      "support": 13064,
+      "l1": 0.042426424825105225,
+      "l2": 0.00881527281997673
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 120664617
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999966303,
+      "support": 100,
+      "l1": 0.7364893235444374,
+      "l2": 0.06332424051445293
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 120664617
+      },
+      "estimate": "average",
+      "mass": 0.9999999999974003,
+      "support": 13244,
+      "l1": 0.019920859100410755,
+      "l2": 0.0032795578586602304
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 120764620
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999964986,
+      "support": 100,
+      "l1": 0.6985058873329373,
+      "l2": 0.05004272351650355
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 120764620
+      },
+      "estimate": "average",
+      "mass": 0.9999999999973457,
+      "support": 13253,
+      "l1": 0.007954438905906396,
+      "l2": 0.0005784777339681673
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 120864623
+      },
+      "estimate": "raw",
+      "mass": 0.999999999995775,
+      "support": 100,
+      "l1": 0.5538444573182658,
+      "l2": 0.0350434697082723
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 120864623
+      },
+      "estimate": "average",
+      "mass": 0.9999999999968732,
+      "support": 13368,
+      "l1": 0.033842104102840095,
+      "l2": 0.006592784559632317
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 120964626
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999967603,
+      "support": 100,
+      "l1": 0.6592738641534527,
+      "l2": 0.05168731687258007
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 120964626
+      },
+      "estimate": "average",
+      "mass": 0.9999999999974569,
+      "support": 13992,
+      "l1": 0.007526210755473365,
+      "l2": 0.000542471401149701
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 121064629
+      },
+      "estimate": "raw",
+      "mass": 0.999999999995452,
+      "support": 100,
+      "l1": 0.6086592182595311,
+      "l2": 0.05011923157655585
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 121064629
+      },
+      "estimate": "average",
+      "mass": 0.9999999999965618,
+      "support": 13602,
+      "l1": 0.03762651127423555,
+      "l2": 0.007843859848901931
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 121164632
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999964587,
+      "support": 100,
+      "l1": 0.6138617293173985,
+      "l2": 0.045712304638662334
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 121164632
+      },
+      "estimate": "average",
+      "mass": 0.9999999999973349,
+      "support": 13566,
+      "l1": 0.01654934798079829,
+      "l2": 0.0025520033899478936
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 105262452
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999999949,
+      "support": 32,
+      "l1": 0.5120840043020769,
+      "l2": 0.05022249001090181
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 105262452
+      },
+      "estimate": "average",
+      "mass": 0.9999999999995025,
+      "support": 32,
+      "l1": 0.5120840043015845,
+      "l2": 0.050222490010910115
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 105262452
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999969738,
+      "support": 32,
+      "l1": 0.5527411621005074,
+      "l2": 0.05659010949129652
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 105262452
+      },
+      "estimate": "average",
+      "mass": 0.9999999999977538,
+      "support": 5402,
+      "l1": 0.004907575660337767,
+      "l2": 0.00025120888691016944
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 105362455
+      },
+      "estimate": "raw",
+      "mass": 0.999999999997222,
+      "support": 32,
+      "l1": 0.5431116193174239,
+      "l2": 0.0538632592620964
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 105362455
+      },
+      "estimate": "average",
+      "mass": 0.9999999999979116,
+      "support": 5505,
+      "l1": 0.004509243448443116,
+      "l2": 0.00023057703935026435
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 105462458
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999968787,
+      "support": 32,
+      "l1": 0.5515670570203958,
+      "l2": 0.05598256335421743
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 105462458
+      },
+      "estimate": "average",
+      "mass": 0.9999999999976316,
+      "support": 5399,
+      "l1": 0.0043937238574103905,
+      "l2": 0.00020341773504697406
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 105562461
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999969689,
+      "support": 32,
+      "l1": 0.5918627995022315,
+      "l2": 0.06343262109422473
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 105562461
+      },
+      "estimate": "average",
+      "mass": 0.9999999999977994,
+      "support": 5459,
+      "l1": 0.004465413994907943,
+      "l2": 0.00022227863187760028
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 105662464
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999969233,
+      "support": 32,
+      "l1": 0.5507580986237464,
+      "l2": 0.0549200177734109
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 105662464
+      },
+      "estimate": "average",
+      "mass": 0.9999999999976903,
+      "support": 5377,
+      "l1": 0.004574246716839265,
+      "l2": 0.00022521561920975106
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 105762467
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999970897,
+      "support": 32,
+      "l1": 0.5748484441230228,
+      "l2": 0.06053297646848417
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 105762467
+      },
+      "estimate": "average",
+      "mass": 0.9999999999979775,
+      "support": 5396,
+      "l1": 0.004155909316805041,
+      "l2": 0.00020575309612994228
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 105862470
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999969489,
+      "support": 32,
+      "l1": 0.5499378708997568,
+      "l2": 0.055307696561186885
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 105862470
+      },
+      "estimate": "average",
+      "mass": 0.9999999999977169,
+      "support": 5334,
+      "l1": 0.004187491625803053,
+      "l2": 0.00019212031157427834
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 105962473
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999969102,
+      "support": 32,
+      "l1": 0.5712918167220405,
+      "l2": 0.05756244260765576
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 105962473
+      },
+      "estimate": "average",
+      "mass": 0.9999999999976874,
+      "support": 5501,
+      "l1": 0.00431226877833231,
+      "l2": 0.00021187576116071425
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 106062476
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999970671,
+      "support": 32,
+      "l1": 0.5713620392110351,
+      "l2": 0.05827086985370033
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 106062476
+      },
+      "estimate": "average",
+      "mass": 0.9999999999977986,
+      "support": 5446,
+      "l1": 0.004057880614531004,
+      "l2": 0.00018608957544836204
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 106162479
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999970705,
+      "support": 32,
+      "l1": 0.5355292335783254,
+      "l2": 0.05484983575394323
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 106162479
+      },
+      "estimate": "average",
+      "mass": 0.9999999999977777,
+      "support": 5584,
+      "l1": 0.004424624752917237,
+      "l2": 0.00022641041981848485
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 120262497
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999999984,
+      "support": 32,
+      "l1": 1.1202058179086773,
+      "l2": 0.17004298387023337
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 120262497
+      },
+      "estimate": "average",
+      "mass": 1.0000000000005724,
+      "support": 32,
+      "l1": 1.1202058179092513,
+      "l2": 0.17004298387058606
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 120262497
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999957353,
+      "support": 32,
+      "l1": 0.8583827512238583,
+      "l2": 0.10021315280272182
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 120262497
+      },
+      "estimate": "average",
+      "mass": 0.9999999999965208,
+      "support": 8162,
+      "l1": 0.10354641674234685,
+      "l2": 0.021744877677477206
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 120362500
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999963299,
+      "support": 32,
+      "l1": 0.8344300667275515,
+      "l2": 0.09294082386182514
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 120362500
+      },
+      "estimate": "average",
+      "mass": 0.9999999999972509,
+      "support": 7864,
+      "l1": 0.08025474729134381,
+      "l2": 0.015667576953510898
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 120462503
+      },
+      "estimate": "raw",
+      "mass": 0.999999999996088,
+      "support": 32,
+      "l1": 1.021994816417473,
+      "l2": 0.1411619165282066
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 120462503
+      },
+      "estimate": "average",
+      "mass": 0.9999999999970128,
+      "support": 8285,
+      "l1": 0.03681352162383834,
+      "l2": 0.0056527290722664545
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 120562506
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999953328,
+      "support": 32,
+      "l1": 0.9996159495404822,
+      "l2": 0.11002022696673504
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 120562506
+      },
+      "estimate": "average",
+      "mass": 0.9999999999963753,
+      "support": 8274,
+      "l1": 0.06575512726692481,
+      "l2": 0.0130226289031316
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 120662509
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999956366,
+      "support": 32,
+      "l1": 1.1125847346928124,
+      "l2": 0.15973456617987483
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 120662509
+      },
+      "estimate": "average",
+      "mass": 0.9999999999967741,
+      "support": 8163,
+      "l1": 0.06395816189707527,
+      "l2": 0.012334630818053591
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 120762512
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999960227,
+      "support": 32,
+      "l1": 0.9150153108637822,
+      "l2": 0.10285101890038434
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 120762512
+      },
+      "estimate": "average",
+      "mass": 0.9999999999970342,
+      "support": 8245,
+      "l1": 0.016835002957479243,
+      "l2": 0.0016847585755026852
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 120862515
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999960745,
+      "support": 32,
+      "l1": 0.9499395680324969,
+      "l2": 0.11396869506850882
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 120862515
+      },
+      "estimate": "average",
+      "mass": 0.9999999999973311,
+      "support": 8314,
+      "l1": 0.03775898226865126,
+      "l2": 0.0057890525178013975
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 120962518
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999964402,
+      "support": 32,
+      "l1": 0.8149500617691353,
+      "l2": 0.08598655602068368
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 120962518
+      },
+      "estimate": "average",
+      "mass": 0.999999999997294,
+      "support": 8148,
+      "l1": 0.058308561074785166,
+      "l2": 0.010909974257245532
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 121062521
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999966286,
+      "support": 32,
+      "l1": 0.8246488978459574,
+      "l2": 0.08769688016200992
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 121062521
+      },
+      "estimate": "average",
+      "mass": 0.9999999999975479,
+      "support": 8689,
+      "l1": 0.11652783473031941,
+      "l2": 0.024039085039279453
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 121162524
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999961318,
+      "support": 32,
+      "l1": 1.0723184341306007,
+      "l2": 0.12123377655705501
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 121162524
+      },
+      "estimate": "average",
+      "mass": 0.9999999999970659,
+      "support": 8342,
+      "l1": 0.10982698375330377,
+      "l2": 0.0204074413034866
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 105261708
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999999949,
+      "support": 8,
+      "l1": 0.6122631356301345,
+      "l2": 0.12474195114244196
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 105261708
+      },
+      "estimate": "average",
+      "mass": 0.9999999999996836,
+      "support": 8,
+      "l1": 0.6122631356298233,
+      "l2": 0.12474195114207487
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 105261708
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999964873,
+      "support": 8,
+      "l1": 0.7891946230386272,
+      "l2": 0.18024345319727478
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 105261708
+      },
+      "estimate": "average",
+      "mass": 0.9999999999972485,
+      "support": 2677,
+      "l1": 0.010962352967447546,
+      "l2": 0.000553801962600062
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 105361711
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999966387,
+      "support": 8,
+      "l1": 0.6549865060471928,
+      "l2": 0.13757411508525508
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 105361711
+      },
+      "estimate": "average",
+      "mass": 0.9999999999974877,
+      "support": 2738,
+      "l1": 0.010463136746575195,
+      "l2": 0.0005320762006178368
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 105461714
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999965405,
+      "support": 8,
+      "l1": 0.6643947864817252,
+      "l2": 0.14039028276238286
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 105461714
+      },
+      "estimate": "average",
+      "mass": 0.9999999999974157,
+      "support": 2845,
+      "l1": 0.011395817373149862,
+      "l2": 0.0005746095411241046
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 105561717
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999965535,
+      "support": 8,
+      "l1": 0.6099369906506431,
+      "l2": 0.12417272050866786
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 105561717
+      },
+      "estimate": "average",
+      "mass": 0.9999999999974234,
+      "support": 2688,
+      "l1": 0.010791078377928313,
+      "l2": 0.000586496123973955
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 105661720
+      },
+      "estimate": "raw",
+      "mass": 0.999999999996524,
+      "support": 8,
+      "l1": 0.8849043122418123,
+      "l2": 0.21736622072375172
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 105661720
+      },
+      "estimate": "average",
+      "mass": 0.9999999999973627,
+      "support": 2746,
+      "l1": 0.010414827148194486,
+      "l2": 0.0005080461644819573
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 105761723
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999965944,
+      "support": 8,
+      "l1": 0.6959495118821691,
+      "l2": 0.1480217604613961
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 105761723
+      },
+      "estimate": "average",
+      "mass": 0.9999999999973532,
+      "support": 2832,
+      "l1": 0.009615772361387347,
+      "l2": 0.0004631891747236558
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 105861726
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999964968,
+      "support": 8,
+      "l1": 0.6727812793648624,
+      "l2": 0.15342689312061653
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 105861726
+      },
+      "estimate": "average",
+      "mass": 0.9999999999972964,
+      "support": 2736,
+      "l1": 0.011106762732926136,
+      "l2": 0.0006298905237040019
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 105961729
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999965364,
+      "support": 8,
+      "l1": 0.6402091067017864,
+      "l2": 0.14205415113023645
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 105961729
+      },
+      "estimate": "average",
+      "mass": 0.9999999999973559,
+      "support": 2765,
+      "l1": 0.010820817344786418,
+      "l2": 0.0005680701090684032
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 106061732
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999965742,
+      "support": 8,
+      "l1": 0.6539484423923254,
+      "l2": 0.1418530094037345
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 106061732
+      },
+      "estimate": "average",
+      "mass": 0.9999999999973713,
+      "support": 2730,
+      "l1": 0.010797498640996155,
+      "l2": 0.0005399779313995638
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 106161735
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999964765,
+      "support": 8,
+      "l1": 0.7727139233499368,
+      "l2": 0.18378198427423334
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 106161735
+      },
+      "estimate": "average",
+      "mass": 0.9999999999974023,
+      "support": 2758,
+      "l1": 0.010341038871109997,
+      "l2": 0.0005231802751190372
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 120261753
+      },
+      "estimate": "raw",
+      "mass": 1.0000000000000013,
+      "support": 8,
+      "l1": 1.1963383903229616,
+      "l2": 0.267279870993852
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 120261753
+      },
+      "estimate": "average",
+      "mass": 1.0000000000007505,
+      "support": 8,
+      "l1": 1.1963383903237108,
+      "l2": 0.2672798709942423
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 120261753
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999959618,
+      "support": 8,
+      "l1": 1.7452183836565114,
+      "l2": 0.3928374415368368
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 120261753
+      },
+      "estimate": "average",
+      "mass": 0.9999999999970103,
+      "support": 4270,
+      "l1": 0.11296817678573591,
+      "l2": 0.019214305034729356
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 120361756
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999958511,
+      "support": 8,
+      "l1": 1.1942082425061478,
+      "l2": 0.22951699097906192
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 120361756
+      },
+      "estimate": "average",
+      "mass": 0.999999999996884,
+      "support": 4376,
+      "l1": 0.19105711121829277,
+      "l2": 0.03981885280238507
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 120461759
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999959776,
+      "support": 8,
+      "l1": 1.1934466119400362,
+      "l2": 0.22798195708137595
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 120461759
+      },
+      "estimate": "average",
+      "mass": 0.9999999999969735,
+      "support": 3758,
+      "l1": 0.1518432801646222,
+      "l2": 0.03122000281510968
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 120561762
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999957689,
+      "support": 8,
+      "l1": 1.1920894632345418,
+      "l2": 0.23939838326600932
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 120561762
+      },
+      "estimate": "average",
+      "mass": 0.9999999999967517,
+      "support": 3936,
+      "l1": 0.2043575688164708,
+      "l2": 0.03857889364451136
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 120661765
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999960361,
+      "support": 8,
+      "l1": 1.1959334274478486,
+      "l2": 0.24224688218310117
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 120661765
+      },
+      "estimate": "average",
+      "mass": 0.9999999999970886,
+      "support": 4024,
+      "l1": 0.04288861174715617,
+      "l2": 0.004588357161189661
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 120761768
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999958801,
+      "support": 8,
+      "l1": 1.2063076122278524,
+      "l2": 0.28016568848683254
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 5,
+        "compression_seed": 120761768
+      },
+      "estimate": "average",
+      "mass": 0.9999999999968465,
+      "support": 4297,
+      "l1": 0.2655764378532419,
+      "l2": 0.05665325023561474
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 120861771
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999961291,
+      "support": 8,
+      "l1": 1.4803328916029126,
+      "l2": 0.3409261979132352
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 6,
+        "compression_seed": 120861771
+      },
+      "estimate": "average",
+      "mass": 0.9999999999971795,
+      "support": 4373,
+      "l1": 0.15141200405108016,
+      "l2": 0.027419864781944654
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 120961774
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999961955,
+      "support": 8,
+      "l1": 1.969638488178585,
+      "l2": 0.4273781902332745
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 7,
+        "compression_seed": 120961774
+      },
+      "estimate": "average",
+      "mass": 0.9999999999971552,
+      "support": 4259,
+      "l1": 0.15027516386886824,
+      "l2": 0.02787850834606643
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 121061777
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999960647,
+      "support": 8,
+      "l1": 1.2934019511254324,
+      "l2": 0.27192848490570976
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 8,
+        "compression_seed": 121061777
+      },
+      "estimate": "average",
+      "mass": 0.9999999999970458,
+      "support": 4159,
+      "l1": 0.20670828820222148,
+      "l2": 0.040523602802809006
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 121161780
+      },
+      "estimate": "raw",
+      "mass": 0.9999999999962287,
+      "support": 8,
+      "l1": 1.196146634990546,
+      "l2": 0.22489305692992292
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 9,
+        "compression_seed": 121161780
+      },
+      "estimate": "average",
+      "mass": 0.999999999997052,
+      "support": 4397,
+      "l1": 0.28101656092531274,
+      "l2": 0.05722873035701707
+    }
+  ],
+  "model_hash": "7893ac3f9558b209511723687472cc664e59c732af688c7a3e56778bd533bf85",
+  "seed": 26472,
+  "seed_global": 26692,
+  "end": 200000,
+  "burn": 100000,
+  "random_replicates": 10,
+  "reference_errors": {
+    "0.85": 1.685327303387551e-13,
+    "1.0": 1.951069111191358e-09
+  },
+  "references": {
+    "0.85": {
+      "manifest": "work/notre-dame-repaired-scc-preview/references/theta085/manifest.json",
+      "sha256": "8450bcdc9bf48f6de0b89d9791fe12a7eb395e73cbcb6a6772b53a526bc7a06e"
+    },
+    "1.0": {
+      "manifest": "work/notre-dame-repaired-scc-preview/references/theta100/manifest.json",
+      "sha256": "30da0387869fc5d63e6d7bed17925615de5f9ccb0b4e729e0641b64615aa82a5"
+    }
+  },
+  "theta1_target": "Unique stationary vector of the same irreducible, aperiodic repaired-SCC Q",
+  "averaging_window": {
+    "begin": 100001,
+    "end": 200000,
+    "count": 100000,
+    "midpoint": 150000,
+    "half_count": 50000
+  },
+  "averaging_definition": "sum x_t for t100001..200000 divided by100000",
+  "initial": "Fresh x0=e_local26472=e_global26692; same fixed restart for both theta values",
+  "old_first_five_replay_checks": [
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 106253460
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m32000_deterministic_r00/result.npz",
+      "prior_result_sha256": "9c52286595e4952d0dc4cd9c7edcf8251063ff2595deb1bb22025bb3722908e8",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 106253460
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m32000_random_r00/result.npz",
+      "prior_result_sha256": "f3493b5bf1fa6bde869a8c49a8553ed3948bd0274835b9377be5f5a999d9b961",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 106353463
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m32000_random_r01/result.npz",
+      "prior_result_sha256": "1667f6dcdb204df58bb174fa8ae6a535fd3ddb16a66141db109116a66b294cc1",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 106453466
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m32000_random_r02/result.npz",
+      "prior_result_sha256": "9d0dd97654f5a40d5d57961715181c3ff1e4bbea5a162c2d1d7da5d6ba1ba652",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 106553469
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m32000_random_r03/result.npz",
+      "prior_result_sha256": "2cd63acd838d9379f07d2b93c1722ff999919112e9e139c85b17c566fd5e4e35",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32000,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 106653472
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m32000_random_r04/result.npz",
+      "prior_result_sha256": "0695d50f4b755a85b79f8e4ba246f684361b6a52da46dcd7a3c3bc3c7a0a8510",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 121253505
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m32000_deterministic_r00/result.npz",
+      "prior_result_sha256": "df92f6d4ba425388a8ba1825b22fee71309ad904af6d010f28ecb30648403ec9",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 121253505
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m32000_random_r00/result.npz",
+      "prior_result_sha256": "d610d76088a5bbb7e303e473d286466b3c49b020a8ada7b5ba7ade0f1ed4205f",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 121353508
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m32000_random_r01/result.npz",
+      "prior_result_sha256": "68fdc13b9bf3107029576ac19d4a50b113e4dffbe88601412094a84043ca014b",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 121453511
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m32000_random_r02/result.npz",
+      "prior_result_sha256": "b15788c4106a40940ce4118c40b14d42243676b100161a4eabc61c2c36f3252b",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 121553514
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m32000_random_r03/result.npz",
+      "prior_result_sha256": "713dce3c657a2c749a53497c6dba98af2182976c561627ccc01429b690396dad",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32000,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 121653517
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m32000_random_r04/result.npz",
+      "prior_result_sha256": "7008a65806920613c453dca1aeae4eefceca59560aba09a04d3009597062f36d",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 105571460
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m10000_deterministic_r00/result.npz",
+      "prior_result_sha256": "37a0e9e74ed8b376e91a315408f50ae89d4ae2b92aabf6c9b8de17ce93640bd5",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 105571460
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m10000_random_r00/result.npz",
+      "prior_result_sha256": "b3fa8e5144757c266e7c921460eb32e12baaebeed05fedd67e665b0f9ec2b26c",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 105671463
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m10000_random_r01/result.npz",
+      "prior_result_sha256": "c487627074e6e042ea7653050d2d94b8aea469f5d5acee9367906a4a69716968",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 105771466
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m10000_random_r02/result.npz",
+      "prior_result_sha256": "913cff0fcfc3aad5321d0486c9f9c4bcf48167decb4d3547279473298a3b7b0f",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 105871469
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m10000_random_r03/result.npz",
+      "prior_result_sha256": "4202fc1913008bfe24906a0165bea5ecccf82796203282e7e30621b919593a18",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 10000,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 105971472
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m10000_random_r04/result.npz",
+      "prior_result_sha256": "867fa7b68c89d476e7b10adb9e21c9acd5c3ceb1c4b48cdb936678993e68312a",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 120571505
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m10000_deterministic_r00/result.npz",
+      "prior_result_sha256": "1f451f49bfebeed70537d586c50a3f3b6dd64f199c4270e73619753fb747b033",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 120571505
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m10000_random_r00/result.npz",
+      "prior_result_sha256": "2a21d065de3f1170df18c0b67bc403f3b973d8df1f434d4305d5f43743d97721",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 120671508
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m10000_random_r01/result.npz",
+      "prior_result_sha256": "171fa2436f1485f5581d6046018498a48b21ac157167fae4ae8bd75c9e8f18cd",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 120771511
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m10000_random_r02/result.npz",
+      "prior_result_sha256": "bcb454ee60b9ef280d14fd03481257c29b85a2d53c29f7ad35964f8f18c5e437",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 120871514
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m10000_random_r03/result.npz",
+      "prior_result_sha256": "5d07a7e39d0914279a336287f1d3f501dab7f8c115c4c197b7bdb46249355f97",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 10000,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 120971517
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m10000_random_r04/result.npz",
+      "prior_result_sha256": "5a9a0ffee82c0fc03a3886748bcdc4fcbfa94f32371c56654fe15014eeea3017",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 105360660
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m3200_deterministic_r00/result.npz",
+      "prior_result_sha256": "4692c87f410a85c0215b47d922a3b0b1e70fee8cb425ab92f7ff681a5692f1dc",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 105360660
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m3200_random_r00/result.npz",
+      "prior_result_sha256": "b35c789d0ea6e1f1f7386404f10385d73a47613d7fbbd66dc1fbdff7e787f27f",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 105460663
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m3200_random_r01/result.npz",
+      "prior_result_sha256": "3ec99bcdc5e44882d0f5b54b378e487ce3fc46060636766fa6ad43096a7a0c5e",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 105560666
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m3200_random_r02/result.npz",
+      "prior_result_sha256": "84b5b5ce484e829f44019a678704ac06ed803592f19fc411b4e548ca824695fd",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 105660669
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m3200_random_r03/result.npz",
+      "prior_result_sha256": "c1e22c1dc8da4cdca04b72d6973969e84dcac816b10783499b94cc53a1e7b727",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 3200,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 105760672
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m3200_random_r04/result.npz",
+      "prior_result_sha256": "38974dcd4578a870ee7225d0514ee832b0c3ccec45c7091f98ce1b1e785faa42",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 120360705
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m3200_deterministic_r00/result.npz",
+      "prior_result_sha256": "e870b0eb169868856482367ca09f9c343ad16c2b8e6b6a7c25793cc9a8941db7",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 120360705
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m3200_random_r00/result.npz",
+      "prior_result_sha256": "dcece12dba8e4c6be0b577e07d2318303923a6d118b18b87a1816b02798f2922",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 120460708
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m3200_random_r01/result.npz",
+      "prior_result_sha256": "4e931145dc23f019703acabc7681bfef88e4d0a4f0f49811ec3be71628f1aca6",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 120560711
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m3200_random_r02/result.npz",
+      "prior_result_sha256": "aff6988b51a129c968dbc617df2c0b78194100c5ff7f0e3c4defc84a70ae7bfb",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 120660714
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m3200_random_r03/result.npz",
+      "prior_result_sha256": "a8194cc515d63d3c199dea570fba0745bc718df72d691b8ac4b045e58909a6c2",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 3200,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 120760717
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m3200_random_r04/result.npz",
+      "prior_result_sha256": "d1575080b7eb7c5e1a5a9baaa0d7535cd4704ebc2c30378a06cc1e354a01cb35",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 105292460
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m1000_deterministic_r00/result.npz",
+      "prior_result_sha256": "baf6437b2a47db14ccf9331e3f4adb2dd5768f5bb4ebf348b9eb7cc626d8989a",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 105292460
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m1000_random_r00/result.npz",
+      "prior_result_sha256": "2379a774bf07c339446478c025e69cbea3c571f3d289a43613592cf968027c8f",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 105392463
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m1000_random_r01/result.npz",
+      "prior_result_sha256": "065a06fa30f227f4be57e7cf88f9915559991319b7c59004abe7fff957b4fb4e",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 105492466
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m1000_random_r02/result.npz",
+      "prior_result_sha256": "22da8261d9690de4aa8f235c8dec41f910c2a3bc0446c7726018abe5770eb093",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 105592469
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m1000_random_r03/result.npz",
+      "prior_result_sha256": "b5b3dd58d243304c14b725d0b43c85892e64af842d948074b0c3d48c0cf9e373",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 1000,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 105692472
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m1000_random_r04/result.npz",
+      "prior_result_sha256": "2823be08ad4eac764105ab66666b63539bb38eabca2e0c5757fc384edab8cd3e",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 120292505
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m1000_deterministic_r00/result.npz",
+      "prior_result_sha256": "00b812a37e961c638a8cfe7172bf318a4fa01b6ab0710aaa0475df6dcce6f9fa",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 120292505
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m1000_random_r00/result.npz",
+      "prior_result_sha256": "bb05634983412773d92b5a6754ad4d5d074b5b370153a5c828e6424d574ed118",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 120392508
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m1000_random_r01/result.npz",
+      "prior_result_sha256": "9625e78e46b3026ffc0b429bd76cc3db12cf8109a00b61d9d516a5ddb0fcd797",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 120492511
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m1000_random_r02/result.npz",
+      "prior_result_sha256": "4c1f085b8aac6073e4c2249aa2cab2043907ce6047f1650a41f285bb5d2486ff",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 120592514
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m1000_random_r03/result.npz",
+      "prior_result_sha256": "85e4b44705b0ade8ead310b499847ce5a513c99d4818c16f1b9a9986aa6b6b2d",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 1000,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 120692517
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m1000_random_r04/result.npz",
+      "prior_result_sha256": "6ded81e6bfc33afdd00db7bfee816ea8b4320c5295db63fd2063b7f78956b9bb",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 105271380
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m320_deterministic_r00/result.npz",
+      "prior_result_sha256": "c5e72b65a08a5951fe21a13b1f4409383f1c752bb9d48ce358d10fe5a95a8f2e",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 105271380
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m320_random_r00/result.npz",
+      "prior_result_sha256": "e47895d5851d1197da49f803e3623b2a3efaf8b58cf4cff1f38812eaa28bcf22",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 105371383
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m320_random_r01/result.npz",
+      "prior_result_sha256": "9bd684679b738707ad378b34d36ee51e9ab82fa470b582d396c17710ab908b27",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 105471386
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m320_random_r02/result.npz",
+      "prior_result_sha256": "5f5e3b0483d1c24f996ebb6740d1badd3e3c3ec19c8a26c86b266c59885778ab",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 105571389
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m320_random_r03/result.npz",
+      "prior_result_sha256": "3e182c1a2bbcdfd4e456d86d13483aa79c8825b2795a35bb69b53454806f45f4",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 320,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 105671392
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m320_random_r04/result.npz",
+      "prior_result_sha256": "9a278d1b5e2d70215a7741d765e563735415598af739037b291728fd7c4f63bb",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 120271425
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m320_deterministic_r00/result.npz",
+      "prior_result_sha256": "8719cb763fb3a7b1811412de722880cc69d6299ead0e9d64998d836320bc56a7",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 120271425
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m320_random_r00/result.npz",
+      "prior_result_sha256": "bb8c25bdc0b983426ef04a06c37c4d9daeaa142bcf3f7e9e2d9752b4cf539fb9",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 120371428
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m320_random_r01/result.npz",
+      "prior_result_sha256": "19d0a8baabed514ffc838bffa4f3584bdfb5a0c06f1bed0a4c5db52ed34672cc",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 120471431
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m320_random_r02/result.npz",
+      "prior_result_sha256": "61372dc068edb6f06268b45040e43a5e4598ffce5d0a3b042084c48013e19a31",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 120571434
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m320_random_r03/result.npz",
+      "prior_result_sha256": "6918addeaddabb1e592ca03e5641802458184d2afd001cbf663b3ab7be9fcbac",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 320,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 120671437
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m320_random_r04/result.npz",
+      "prior_result_sha256": "bc0ade423e9cde2e22dc7d6604925e9a0932d61cca2e45ab9042809772143458",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 105264560
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m100_deterministic_r00/result.npz",
+      "prior_result_sha256": "7df0242d0113f5085e28102ea5a9568ad87736320dfd97f1d1b896e01ad052af",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 105264560
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m100_random_r00/result.npz",
+      "prior_result_sha256": "c69d57d59ef92986dd459e9fca44a6a4bbdcc9000158dc45e297ba9210f963b8",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 105364563
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m100_random_r01/result.npz",
+      "prior_result_sha256": "d8d2957213335061ed66d93c7abcd656ac239acae2785f3b3b325ef9e333a168",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 105464566
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m100_random_r02/result.npz",
+      "prior_result_sha256": "cd669ae1afe818be1862e8ca336fb1622fba01214af30fcd01ec2cee2a418eef",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 105564569
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m100_random_r03/result.npz",
+      "prior_result_sha256": "a9b7a3ca5fec1004b99a4430c896729e5a03a328ff5b3d411f56bae9517139e5",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 100,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 105664572
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m100_random_r04/result.npz",
+      "prior_result_sha256": "6278e8e1cde5772ad56103113820cd3b7f258643e531bd759265b9f9597869fe",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 120264605
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m100_deterministic_r00/result.npz",
+      "prior_result_sha256": "e51b91c01f8f7b273ad66fe28dd82680274835a1c5d16475138c8db6d241bfb4",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 120264605
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m100_random_r00/result.npz",
+      "prior_result_sha256": "59f57c3a094995e5aa4109d91b88c975c034209f9ba559794d2df9fcc85fd089",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 120364608
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m100_random_r01/result.npz",
+      "prior_result_sha256": "52ab61809b64cc7f7a7084613623620e8f81c6376486f405e830388fca9c859a",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 120464611
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m100_random_r02/result.npz",
+      "prior_result_sha256": "257ce04574aea0f14b5cca411b3324ebd9ab11fa59938e4956858b34333fc6ba",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 120564614
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m100_random_r03/result.npz",
+      "prior_result_sha256": "dfc3bd1683c0b56a59ee57087f4e3f70ac81a4b3738469b6ee44b8a408cea9e7",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 100,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 120664617
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m100_random_r04/result.npz",
+      "prior_result_sha256": "6a252a3f07f2a062e2841185a3ca120f2a74d2704fbb606ae25888680eefafab",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 105262452
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m32_deterministic_r00/result.npz",
+      "prior_result_sha256": "324966ddfd615c0b8b01b7f82abcbbf3efe732938fb8e6e9ebc3a1c269e31c39",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 105262452
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m32_random_r00/result.npz",
+      "prior_result_sha256": "388f7748fc6d169a815679eb1babc1a768afdfcafb4e68917de8546570996b17",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 105362455
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m32_random_r01/result.npz",
+      "prior_result_sha256": "43db02eab5aef517ff47b6ffc5f14e953a005b29a87e6e4b5fa19a8d48157714",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 105462458
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m32_random_r02/result.npz",
+      "prior_result_sha256": "6e491ddc19314f2295938bfc7f35fe948b4fe47d5d0f4529885fc63b4846d367",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 105562461
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m32_random_r03/result.npz",
+      "prior_result_sha256": "ce246e2723b7be2b3601a0f371d049ea69d9db7ae1493268e13bc0372a4b862d",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 32,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 105662464
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m32_random_r04/result.npz",
+      "prior_result_sha256": "c527e625e033305ae8532426ccd23a22c3dfa71d58760dbbb89f98f0e1b743d0",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 120262497
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m32_deterministic_r00/result.npz",
+      "prior_result_sha256": "2d88a35844e8c71cfc8b5062085e5d8cd5c7411745bae74e5995d5b04a4352e4",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 120262497
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m32_random_r00/result.npz",
+      "prior_result_sha256": "a597e28e27f67934665ecda52cbfae149a1ebc80f3386e4d7a3230efdae8cd7c",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 120362500
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m32_random_r01/result.npz",
+      "prior_result_sha256": "c15bf7ae7ccd58cc69a1c02dfe4fa103a9e76e0e70696394d10795721114d36d",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 120462503
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m32_random_r02/result.npz",
+      "prior_result_sha256": "304209fb6527a4a5163d2dcfca5f39a436dab5b78d8249d545ba90590fabe953",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 120562506
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m32_random_r03/result.npz",
+      "prior_result_sha256": "44aaf9b9299507ce1b4f51b4d0b447855a8a4d59529a399f9f4946084882bcb0",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 32,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 120662509
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m32_random_r04/result.npz",
+      "prior_result_sha256": "2b9c200df4f6eb7e738b8c250db64b864240f19532fe6db10a9cbc1f94432ae8",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 105261708
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m8_deterministic_r00/result.npz",
+      "prior_result_sha256": "4fb5194b28eea030ae83b2e9d9d37e784f644549238cf8acd20f16792cc92f80",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 105261708
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m8_random_r00/result.npz",
+      "prior_result_sha256": "726dec0246f699409688529484616cfa227bbfd771118becb786d1844ff7774e",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 105361711
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m8_random_r01/result.npz",
+      "prior_result_sha256": "edc2958350b3d44b0f857147ac6e7a6d20de48373dc724b709fd4512411759c1",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 105461714
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m8_random_r02/result.npz",
+      "prior_result_sha256": "d1433cbc478b40c39ee2b1f09ebe849ada813940336eae683cd72461733d85ac",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 105561717
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m8_random_r03/result.npz",
+      "prior_result_sha256": "370f74c0036982ad9902a763b0346528a3912155af20b26e5fd00013ae6d7eb2",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 0.85,
+        "m": 8,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 105661720
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta085_m8_random_r04/result.npz",
+      "prior_result_sha256": "15ab431c3a31ea16618e6c5e89f9c8d4d9b3b83cc3009507d2cbf067b9da0358",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "deterministic",
+        "replicate": 0,
+        "compression_seed": 120261753
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m8_deterministic_r00/result.npz",
+      "prior_result_sha256": "b2c194bc9267e19fd32697cd51b75d18fe4133d925f3db7238400c9549792420",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 0,
+        "compression_seed": 120261753
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m8_random_r00/result.npz",
+      "prior_result_sha256": "f734a07fcc77204e26f65e8adbb62f77eed7b566585fc1ef1f4a2af1b19f2c79",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 1,
+        "compression_seed": 120361756
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m8_random_r01/result.npz",
+      "prior_result_sha256": "fa729088aaab469fb5ee33bac2e3e46529fed687188d69b1a68544ec37087cfd",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 2,
+        "compression_seed": 120461759
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m8_random_r02/result.npz",
+      "prior_result_sha256": "a9141e5fb09efbb4ec2ad277a81ae22c08adf0fcce4d8e9d134b95795251d6b2",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 3,
+        "compression_seed": 120561762
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m8_random_r03/result.npz",
+      "prior_result_sha256": "ad15f8629d402ac3e8b72d596b3600e6be543e3431516c80106f55329a022bf5",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    },
+    {
+      "job": {
+        "theta": 1.0,
+        "m": 8,
+        "method": "random",
+        "replicate": 4,
+        "compression_seed": 120661765
+      },
+      "status": "passed",
+      "bitwise_raw_state": true,
+      "bitwise_rng_state": true,
+      "prior_result": "work/notre-dame-repaired-scc-long/runs/theta100_m8_random_r04/result.npz",
+      "prior_result_sha256": "097cb8bc0cf67507fd3276de2095f17b686d0bff34819ee25b2d4757a0f64b02",
+      "interpretation": "Averaging window changes only the accumulator, not the power trajectory"
+    }
+  ],
+  "old_first_five_replay_count": 96,
+  "ordinary_power": {
+    "status": "complete",
+    "path": "work/notre-dame-repaired-scc-preview/diagnostics/ordinary-power-status.json",
+    "sha256": "12a3e22be4dc30461b9d2ad3a67f9932d3f0f26d04e874e4948cb03107431b40",
+    "burn_iteration": 100000,
+    "burn_point": {
+      "iteration": 100000,
+      "elapsed_seconds": 71.95497520791832,
+      "l1_to_saved_reference": 7.371647425286996e-07,
+      "exact_seed_trajectory_l1_lower": 7.349250140987542e-07,
+      "exact_seed_trajectory_l1_upper": 7.394044709586449e-07,
+      "forward_l1_error_upper": 2.886579864858651e-10,
+      "metric_rounding_allowance": 1.3322679569161292e-15,
+      "mass": 0.999999999997827,
+      "elapsed_time_scope": "additional continuation after80000"
+    },
+    "plotted": false,
+    "interpretation": "Uncompressed power bias is separate from sparsification; burn-in error is not assumed zero"
+  },
+  "ordinary_power_plotted": false,
+  "source_hashes": {
+    "postprocess.py": "584091c2ec1ac953675a39b67f989ffd7454257abf05ce20cc885e67125e5e8b",
+    "plot_support.py": "5e091a988fbcd91abb48a8e17fc7d911540eeccbaf545af50e79e7e714b13e0f",
+    "runner.py": "e9a9458ee8a00210f39ec630b6fe3d196ca4be58a4430f4ed64ee74611809046",
+    "nd_robust_compression.py": "3bb4ecb93e33a8fca9730ae7190f565d34a7782adc5fde3bedb80e8df36e9236",
+    "plot_webbase.py": "83e39fa805fe2992240da845b22252c210fca69d9e0b87d98e5330266621d881"
+  },
+  "paper_changed": false,
+  "archive_note": "File locations in this original validation report are relative provenance labels, not runtime dependencies. The saved numerical tables and packaged stationary references are sufficient to recreate the figure.",
+  "origin_quality_sha256": "ec427e7d22c87a54ab74fc1712f90d168236a9ecab40f087b1d93f2b734eadd1"
+}

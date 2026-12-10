@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "tested_end": 1000,
+  "model": "Full Notre Dame repaired SCC,311369 states",
+  "measured_l1_bitwise_matches_frozen": true,
+  "certified_l1_upper_bitwise_matches_frozen": true,
+  "full_180000_step_regeneration_run": false,
+  "code_note": "After this numerical check, only CLI defaults were set to final pagerank/bias installation paths; numerical code unchanged."
+}

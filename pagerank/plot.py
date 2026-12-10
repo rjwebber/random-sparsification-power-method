@@ -43,7 +43,7 @@ def sparse_baselines(settings):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--summary', type=Path, default=ROOT/'saved/paper-five-seeds')
+    parser.add_argument('--summary', type=Path, default=ROOT/'saved/ten-seeds')
     parser.add_argument('--output', type=Path, default=ROOT/'output/saved-figures')
     parser.add_argument('--stem', default='notre_dame_scc')
     parser.add_argument('--references',type=Path)

@@ -1,0 +1,19 @@
+{
+  "original_sources": [
+    {
+      "path": "work/notre-dame-repaired-scc-preview/diagnostics/ordinary_power.py",
+      "sha256": "e8609dcf8cd97cc1d844a0c9e0854c40001c4315b6e2ee761ae72b4761803cd8"
+    },
+    {
+      "path": "work/notre-dame-repaired-scc-preview/diagnostics/ordinary_power_continue.py",
+      "sha256": "2b8fc9f081d22905b345e96697ac76835927a51f9a05572572482ebe26d8d15d"
+    },
+    {
+      "path": "work/notre-dame-repaired-scc-preview/diagnostics/ordinary_power_to180000.py",
+      "sha256": "ab9f56c649a89634dccca948c9793afa362f6e4ce7f4dd57a0c37032307c7e61"
+    }
+  ],
+  "kernel_source": "work/notre-dame-repaired-scc-preview/diagnostics/ordinary_power_to180000.py",
+  "extracted_kernel_sha256": "52e05071069e072245f7a20ad3396583335fa1ae006d53e286496405b46516b2",
+  "packaging": "The advance function, including the Numba decorator, was extracted byte-for-byte. The portable driver parameterizes file paths and unifies the original continuation stages; its forward-error bound uses the same gamma(depth+8) allowance and exact Fraction evaluation."
+}

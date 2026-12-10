@@ -13,7 +13,9 @@
     "Twelve complete smoke trajectories, independent L1/L2 error rescans, sparse lower bounds, averaging half-window checks, plots",
     "Saved five-seed L1/L2 figure recreated and visually checked",
     "Frozen references checked by fresh balanced residuals; bounds unchanged",
-    "Both stationary reference vectors regenerated from scratch and independently certified"
+    "Both stationary reference vectors regenerated from scratch and independently certified",
+    "Completed ten-seed archive: all 352 final error rows, 64 complete ensemble groups, 176 trajectories and table checksums validated",
+    "Ten-seed default L1 and L2 plots are pixel-identical to the completed experiment figures; all 96 original first-five trajectory/RNG replay checks recorded as passed"
   ],
   "frozen_reference_epsilon": {
     "0.85": 1.685327303387551e-13,
@@ -23,7 +25,6 @@
     "0.85": 5.773159728050833e-14,
     "1": 2.079480035233199e-09
   },
-  "full_ten_seed_rerun_included": false,
   "source_hashes": {
     "runner.py": "82f13f42913e519ec7c146ce3515388b2defa56fa898bd305cfc1c9304b632cb",
     "compression.py": "3bb4ecb93e33a8fca9730ae7190f565d34a7782adc5fde3bedb80e8df36e9236",
@@ -31,8 +32,11 @@
     "nd_scc_model.py": "b2871ec17e0283a977556751e55687a4ba19459fbe9d07965302bc8b6c74c34a",
     "build_references.py": "1f064e62d226ccbf92e8a694ed588f85aa5d2714f21fd9ebcdd519680215d9ef",
     "postprocess.py": "561ebfffd27ac1d9886b89e401877ff6e761d3a88d7d84e270c603fec299e833",
-    "plot.py": "8caca8ce4ea1c47c33716bff02379d4fc461b882de8b48d4437c1a2ede822898",
+    "plot.py": "8f4a7545e32e2c7369e1c8fb5d1c283b9f6d7d8214ed83bf4a77bf3360f55b94",
     "plot_support.py": "fae8e6e37d34eee96d7ec24ab53f61e355527715d3d00aa89c1ba60409c11f24",
     "style.py": "4edf090230f305fcb3c2ad32be8b596b64acbee378fce74a41a2d381287a9248"
-  }
+  },
+  "completed_ten_seed_summary_included": true,
+  "full_ten_seed_raw_checkpoints_included": false,
+  "ten_seed_validation": "saved/ten-seeds/verification.json"
 }

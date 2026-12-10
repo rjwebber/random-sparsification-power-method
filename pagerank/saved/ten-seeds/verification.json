@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "final_error_rows": 352,
+  "complete_ensemble_groups": 64,
+  "trajectories": 176,
+  "random_replicates": 10,
+  "burn": 100000,
+  "end": 200000,
+  "table_bytes_and_hashes_match_completed_run": true,
+  "all_96_recorded_prior_run_replays_passed": true,
+  "machine_specific_paths_removed_from_validation_provenance": true,
+  "images": {
+    "l1": {
+      "shape": [
+        735,
+        1537,
+        4
+      ],
+      "pixel_identical_to_completed_run": true,
+      "pixel_discrepancies": 0,
+      "source": "work/notre-dame-scc-ten-seeds-2026-12-09/figures/notre_dame_scc_ten_seeds_l1.png",
+      "source_sha256": "65bc05ff7d4ea88c1edcb8c20a5cd5cfc8ba53fee7abe85cc3c626aa88ef506b",
+      "regenerated_sha256": "65bc05ff7d4ea88c1edcb8c20a5cd5cfc8ba53fee7abe85cc3c626aa88ef506b"
+    },
+    "l2": {
+      "shape": [
+        735,
+        1537,
+        4
+      ],
+      "pixel_identical_to_completed_run": true,
+      "pixel_discrepancies": 0,
+      "source": "work/notre-dame-scc-ten-seeds-2026-12-09/figures/notre_dame_scc_ten_seeds_l2.png",
+      "source_sha256": "8fe4f797dd5870cb607c160f899d545f72a08ba638da0f4f59f14a9d62eecddf",
+      "regenerated_sha256": "8fe4f797dd5870cb607c160f899d545f72a08ba638da0f4f59f14a9d62eecddf"
+    }
+  }
+}

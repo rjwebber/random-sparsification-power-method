@@ -1,0 +1,56 @@
+{
+  "status": "complete",
+  "profile": "ten-seeds",
+  "end": 200000,
+  "burn": 100000,
+  "random_replicates": 10,
+  "trajectories": 176,
+  "error_rows": 352,
+  "model_hash": "7893ac3f9558b209511723687472cc664e59c732af688c7a3e56778bd533bf85",
+  "averaging_window": {
+    "begin": 100001,
+    "end": 200000,
+    "count": 100000
+  },
+  "files": {
+    "final_errors.csv": {
+      "sha256": "a1ab0c7b603413f3dc0b72dac5c85add119b476fa64ddf48ba34133e36f2b3ef",
+      "bytes": 78155,
+      "origin": "work/notre-dame-scc-ten-seeds-2026-12-09/summary/final_errors.csv"
+    },
+    "postburn_diagnostics.csv": {
+      "sha256": "71bdb6d18ef134dbc5f8a9fad6f576adb5a0988841ffb0eecdb187d4ad279e72",
+      "bytes": 53422,
+      "origin": "work/notre-dame-scc-ten-seeds-2026-12-09/summary/postburn_diagnostics.csv"
+    },
+    "trajectory_errors.csv": {
+      "sha256": "2cc5cf76a9def2ef166396fa10a3d8ddc7ca3fbbda1dd6b68309611f6eb76cb3",
+      "bytes": 1906192,
+      "origin": "work/notre-dame-scc-ten-seeds-2026-12-09/summary/trajectory_errors.csv"
+    },
+    "ensemble_summary.csv": {
+      "sha256": "c541f25ca8a5f717d28b3394e32906be95a7112582d3393ae81fdb8389df10a7",
+      "bytes": 20894,
+      "origin": "work/notre-dame-scc-ten-seeds-2026-12-09/summary/ensemble_summary.csv"
+    },
+    "tails.csv": {
+      "sha256": "cf7329bc7b4abd5b317ad2f8fa3507488e2cc11c7439ee4b70962f6766e002f3",
+      "bytes": 3684,
+      "origin": "work/notre-dame-scc-ten-seeds-2026-12-09/summary/tails.csv"
+    }
+  },
+  "original_quality": {
+    "origin": "work/notre-dame-scc-ten-seeds-2026-12-09/summary/quality.json",
+    "sha256": "ec427e7d22c87a54ab74fc1712f90d168236a9ecab40f087b1d93f2b734eadd1"
+  },
+  "quality_packaging_changes": [
+    "Machine-specific workspace prefixes removed from file-location provenance labels.",
+    "Added archive_note and origin_quality_sha256; numerical checks and bounds unchanged."
+  ],
+  "source_plan": {
+    "origin": "work/notre-dame-scc-ten-seeds-2026-12-09/plan.json",
+    "sha256": "b90225b164bf72d67f532193528fd36dbd3c52af4dc2ed694e78b10aa475acd2"
+  },
+  "source_runner_sha256": "e9a9458ee8a00210f39ec630b6fe3d196ca4be58a4430f4ed64ee74611809046",
+  "initial": "Fixed restart original SNAP vertex26692, compact26472; ten independent compression streams per theta and budget."
+}

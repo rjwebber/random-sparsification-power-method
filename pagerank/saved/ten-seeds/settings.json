@@ -1,0 +1,27 @@
+{
+  "n": 311369,
+  "thetas": [
+    0.85,
+    1.0
+  ],
+  "mgrid": [
+    8,
+    32,
+    100,
+    320,
+    1000,
+    3200,
+    10000,
+    32000
+  ],
+  "end": 200000,
+  "burn": 100000,
+  "random_replicates": 10,
+  "model_hash": "7893ac3f9558b209511723687472cc664e59c732af688c7a3e56778bd533bf85",
+  "seed": 26472,
+  "seed_global": 26692,
+  "base_seed": 20261205,
+  "average_definition": "sum x_t for t100001..200000 divided by100000",
+  "graph_scope": "largest SCC after dangling-to-restart repair; uniform retained outgoing transitions",
+  "ensemble": "one fixed target/restart per theta; ten independent compression seeds; deterministic once"
+}

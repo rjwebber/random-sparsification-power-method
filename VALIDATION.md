@@ -33,3 +33,20 @@ The costly complete experiment ensembles and complete mixing-time matrix-power
 regenerations were not repeated during packaging. Commands to perform them
 are included. Cached certificate checks explicitly retain the frozen
 propagations as inputs; they are not described as full regeneration.
+
+## Completed ten-seed update
+
+The replacement Notre Dame ensemble completed all 176 trajectories with
+100,000 burn-in iterations and 200,000 total iterations. All 352 final-error
+rows and 64 ensemble groups passed validation. All 96 eligible final-state
+and random-number-state comparisons with the former experiment matched
+bit for bit. Both L1 and L2 plots regenerated from the versioned ten-seed
+tables match the completed-run PNGs exactly. Those tables now drive the
+default PageRank plot and Figure 4 in Overleaf.
+
+The initialization-bias audit bounds the actual averaged theta=1 trajectory
+by 2.6169406672277696e-7 in L1, uniformly in the sparsity budget. It combines
+frozen point and mixing certificates with exact rational summation. The
+optional ordinary-power certificate generator passed a real-graph 1,000-step
+check, matching the original measured error and upper bound bit for bit;
+its full 180,000-step regeneration was not launched during this update.

@@ -17,9 +17,14 @@ python pagerank/plot.py
 
 This requires no graph download and writes both `notre_dame_scc_l1` and
 `notre_dame_scc_l2` as PDF and PNG under `pagerank/output/saved-figures`.
-It uses the saved, independently rescanned error tables for the currently
-displayed **five-seed** experiment, with `t_b = 180000` and `t = 200000`.
-The ten-seed rerun is a distinct profile, not relabeled five-seed data.
+It uses the saved, independently rescanned error tables for the completed
+**ten-seed** experiment, with `t_b = 100000` and `t = 200000`.
+All 176 trajectories and 352 final error measurements passed validation.
+The former five-seed comparison remains available for an explicit comparison:
+
+```bash
+python pagerank/plot.py --summary pagerank/saved/paper-five-seeds --output pagerank/output/five-seed-figures
+```
 
 ## Prepare exactly the paper's graph
 
@@ -70,11 +75,11 @@ deadline pause/resume, and rejection of incompatible checkpoints.
 ## Repeat the numerical experiments
 
 ```bash
-# Requested new experiment: ten compression seeds, 100000 burn-in, 200000 total.
+# Paper experiment: ten compression seeds, 100000 burn-in, 200000 total.
 python pagerank/run_experiments.py --profile ten-seeds --workers 6
 python pagerank/postprocess.py --output pagerank/output/ten-seeds
 
-# Exact settings of the currently displayed five-seed comparison.
+# Former five-seed comparison, retained for comparison.
 python pagerank/run_experiments.py --profile paper-five-seeds --workers 6
 python pagerank/postprocess.py --output pagerank/output/paper-five-seeds
 ```
@@ -148,9 +153,26 @@ text, centered panel titles and a vertically centered legend on the right.
 
 ## Included saved results
 
-`saved/paper-five-seeds` contains the currently displayed final errors,
-iteration diagnostics, averaging diagnostics, settings and provenance. No
-multi-hour experiment or generated checkpoint is committed to Git.
-The separate ten-seed run launched on the author's laptop was still running
-when this package was assembled; no results from an incomplete ensemble are
-represented as complete here.
+The remaining initialization bias is checked separately in
+[bias/README.md](bias/README.md). For theta=1 and the actual averaging window,
+the L1 norm of the expected averaged error is below 2.7e-7, uniformly in the
+sparsity budget. This is below one quarter of the smallest plotted mean
+averaged randomized error, but should not be described as zero. It does not
+explain the large separation from deterministic sparsification. This bound
+concerns initialization in the mathematical algorithm, separately from
+stationary-reference uncertainty and floating-point effects.
+
+`saved/ten-seeds` contains the final errors, iteration diagnostics, averaging
+diagnostics, ensemble summaries, sparse baselines, settings and provenance
+for the completed ten-seed experiment. It is the default figure input.
+All 96 terminal-state and RNG-state comparisons with the earlier runs passed
+bit for bit. Changing the averaging window does not change the underlying
+power trajectory. The 100,000 averaged iterates are exactly
+`x_100001,...,x_200000`.
+
+`saved/paper-five-seeds` retains the former five-seed comparison with
+`t_b = 180000`. No large trajectory checkpoint is committed to Git.
+Paths in the saved validation reports are relative provenance labels, not
+runtime dependencies. Saved tables and the packaged references suffice for
+plot generation; complete trajectories can be regenerated with the matching
+experiment profile.

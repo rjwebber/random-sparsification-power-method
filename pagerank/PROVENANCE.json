@@ -50,6 +50,14 @@
     "local imports and configurable output folders",
     "command-line profiles preserve original seeds, graph and kernels",
     "postprocessing no longer requires a second local copy of old trajectories to replay-check them",
-    "saved tables retain their original provenance and frozen reference uncertainties"
-  ]
+    "saved tables retain their original provenance and frozen reference uncertainties",
+    "Default saved plot now uses the completed ten-seed experiment with burn100000/end200000; the former five-seed comparison remains explicitly selectable."
+  ],
+  "saved_results": {
+    "default_profile": "ten-seeds",
+    "completed_archive": "saved/ten-seeds",
+    "former_comparison": "saved/paper-five-seeds",
+    "provenance": "saved/ten-seeds/provenance.json",
+    "validation": "saved/ten-seeds/verification.json"
+  }
 }

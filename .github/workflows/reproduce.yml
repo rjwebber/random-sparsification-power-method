@@ -25,6 +25,7 @@ jobs:
       - run: python pagerank/prepare_model.py
       - run: python pagerank/selftest_runner.py
       - run: python mixing/smoke_test.py
+      - run: python pagerank/bias/certify_average_bias.py
       - run: python mixing/verify_ising.py
       - run: python mixing/verify_theta085.py --model pagerank/model
       - run: python ising/plot.py --l2
