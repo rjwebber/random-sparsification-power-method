@@ -166,7 +166,7 @@ def main():
             r.CODE_ROOT/'runner.py',r.COMPRESSION,p.STYLE_PATH]},paper_changed=False)
     r.atomic_json(r.ROOT/'summary/quality.json',quality)
     artifacts=p.plot(rows,tails,settings,quality,output=r.ROOT/'figures',stem='notre_dame_scc',
-        production=settings['end']==200000 and settings['burn'] in [100000,180000])
+        production=settings['end']==200000 and settings['burn']==100000)
     r.atomic_json(r.ROOT/'summary/artifacts.json',dict(status='complete',artifacts=artifacts,
         quality=r.digest(r.ROOT/'summary/quality.json')))
     print(json.dumps(dict(status='complete',trajectories=len(alljobs),error_rows=len(rows),artifacts=artifacts)),flush=True)

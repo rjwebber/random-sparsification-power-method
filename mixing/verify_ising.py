@@ -44,6 +44,7 @@ def main():
     assert lower['certifies_matrix_allowance'] and lower['certifies_stationary_allowance']
     assert lower['certifies_lower'] and upper['certifies']
     assert lower['t'] == 630 and upper['t'] == 631
+    assert upper['matrix_error_bound'] >= lower['matrix_error_upper']
     report = {'mixing_time': 631, 'lower_at_630': lower['extreme_pair_tv_lower'],
               'upper_at_631': upper['alpha_upper'],
               'trace_recomputed': args.rebuild, 'ritz_candidates_recomputed': args.rebuild,

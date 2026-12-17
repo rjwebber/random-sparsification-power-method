@@ -96,13 +96,18 @@ def aggregate(group,method,replicates,metric='l1'):
     if not np.isfinite(values).all():raise RuntimeError('Nonfinite plot values')
     lo=np.array([x[f'{metric}_lower'] for x in group])
     hi=np.array([x[f'{metric}_upper'] for x in group])
-    return dict(mean=float(values.mean()),mean_lower=float(lo.mean()),mean_upper=float(hi.mean()),
+    summary=dict(mean=float(values.mean()),mean_lower=float(lo.mean()),mean_upper=float(hi.mean()),
                 q20=float(np.quantile(values,.2)),q80=float(np.quantile(values,.8)),
                 q20_lower=float(np.quantile(lo,.2)),q80_upper=float(np.quantile(hi,.8)),count=count)
+    if metric=='l1':
+        summary.update(rms=float(np.sqrt(np.square(values).mean())),
+                       rms_lower=float(np.sqrt(np.square(lo).mean())),
+                       rms_upper=float(np.sqrt(np.square(hi).mean())))
+    return summary
 
 
 def plot(rows,tails,settings,quality,output=None,stem=FIGURE_STEM,production=True):
-    """Render both metrics; only L1 is intended for the paper's main figure."""
+    """Render RMS L1 for the paper and the additional mean L2 comparison."""
     import matplotlib
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
@@ -116,6 +121,8 @@ def plot(rows,tails,settings,quality,output=None,stem=FIGURE_STEM,production=Tru
     folder.mkdir(parents=True,exist_ok=True)
     artifacts=[]
     for metric in ['l1','l2']:
+        statistic='rms' if metric=='l1' else 'mean'
+        aggregation='Root mean square' if metric=='l1' else 'Arithmetic mean'
         style.styles()
         fig,axes=plt.subplots(1,2,figsize=(style.WIDTH,2.3),sharey=True)
         fig.subplots_adjust(left=.11,right=.74,bottom=.22,top=.94)
@@ -123,8 +130,8 @@ def plot(rows,tails,settings,quality,output=None,stem=FIGURE_STEM,production=Tru
             n=settings.get('n',r.model.N),theta=settings['thetas'],seed=r.SEED,seed_global=r.SEED_GLOBAL,
             end=settings['end'],burn=settings['burn'],random_replicates=settings['random_replicates'],
             production=production,paper_changed=False,metric=metric,model_hash=settings.get('model_hash'),
-            aggregation=f"Mean individual errors over {settings['random_replicates']} independent sparsification seeds for one fixed restart vertex",
-            band='20th percentile of lower error bounds to 80th percentile of upper error bounds',
+            aggregation=f"{aggregation} of individual errors over {settings['random_replicates']} independent sparsification seeds for one fixed restart vertex",
+            band='20th percentile of lower error bounds to 80th percentile of upper error bounds' if metric=='l2' else None,
             reference_errors=quality.get('reference_errors'),references=quality.get('references'),
             baseline_meaning='Best m-sparse stochastic vector; averages may exceed m nonzeros',
             colors=style.COLORS,curves={},baseline={},font_TeX_points=10,width_inches=style.WIDTH,
@@ -139,15 +146,16 @@ def plot(rows,tails,settings,quality,output=None,stem=FIGURE_STEM,production=Tru
                                    and x['method']==method and x['estimate']==estimate],method,
                                   settings['random_replicates'],metric) for m in grid]
                 color,line,marker,_=style.STYLES[name]
-                means=[x['mean'] for x in points]
-                low=[x['q20_lower'] for x in points];high=[x['q80_upper'] for x in points]
-                ax.plot(grid,style.positive(means),color=color,linestyle=line,marker=marker,
+                errors=[x[statistic] for x in points]
+                high=[x['q80_upper'] for x in points]
+                ax.plot(grid,style.positive(errors),color=color,linestyle=line,marker=marker,
                         markeredgecolor='white',markeredgewidth=.4,zorder=4)
-                if method=='random':
+                if metric=='l2' and method=='random':
+                    low=[x['q20_lower'] for x in points]
                     ax.fill_between(grid,style.log_band(low),style.log_band(high),
                                     color=color,alpha=.12,linewidth=0,zorder=1)
                 manifest['curves'][f'{theta:g}_{name}']=dict(m=grid,points=points)
-                point_values.extend(means+high)
+                point_values.extend(errors+high)
             baseline=[next(x for x in tails if x['theta']==theta and x['m']==m) for m in grid]
             field=f'best_sparse_{metric}'
             ax.plot(grid,style.positive([x[field] for x in baseline]),color=style.COLORS['magenta'],linestyle='--',linewidth=1.5)

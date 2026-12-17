@@ -22,7 +22,7 @@ python mixing/smoke_test.py
 This uses exact rational arithmetic to check eight perturbed/unperturbed
 four- and five-state first-hitting identities and error bounds, tests a
 signed sparse-product roundoff allowance against exact arithmetic, and
-checks the appendix's lazy directed four-cycle (mixing time 2). It does not
+checks a lazy directed four-cycle (mixing time 2). It does not
 claim to verify the large data sets.
 
 ## Ising: exact mixing time 631
@@ -78,10 +78,12 @@ representations used for numerical products. The model hash is
 `7893ac3f9558b209511723687472cc664e59c732af688c7a3e56778bd533bf85`.
 
 The 42 MB supporting archive is a release asset rather than a Git-tracked
-file. Put `notre-dame-certificate.tar.gz` next to
-`mixing/artifacts/manifest.json` after downloading the repository's
-supporting-data release. The manifest pins the archive and each extracted
-array by SHA-256. No graph or model download is performed by the verifier.
+file. Download `notre-dame-certificate.tar.gz` and place it next to
+`mixing/artifacts/manifest.json`. [Certificate release](https://github.com/rjwebber/random-sparsification-power-method/releases/tag/certificates-v1)
+
+The manifest pins the archive and each extracted
+array by SHA-256. The full archive expands to about 224 MB. No graph or
+model download is performed by the verifier.
 
 ```sh
 # Seconds: recombine the saved certificates and check final inequalities.
@@ -149,14 +151,3 @@ when validating the experiment's reference vector. Its loose mixing-time
 upper bound is **not** the exact 25,758 result. The original numerical
 argument and exact-rational fixture are unchanged; only file paths are
 parameterized. The origin hash is in `notre_dame/hub-origin.json`.
-
-## Maintainer: create the supporting-data release asset
-
-```sh
-python mixing/package_local_artifacts.py --source /path/to/original/notre-dame-exact-mixing
-```
-
-The command checks every original array against the recorded origin
-hashes, then creates the archive and its manifest. All release arrays are
-preserved byte for byte. No exploratory checkpoints or other graph data
-are included. The full archive expands to about 224 MB.

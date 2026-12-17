@@ -28,17 +28,16 @@
     "plot_support.py": {
       "origin": "work/notre-dame-scc-ten-seeds-2026-12-09/plot_support.py",
       "original_sha256": "5e091a988fbcd91abb48a8e17fc7d911540eeccbaf545af50e79e7e714b13e0f",
-      "packaged_sha256": "fae8e6e37d34eee96d7ec24ab53f61e355527715d3d00aa89c1ba60409c11f24"
+      "packaged_sha256": "eaa4db97543384f8b2f05bfd7eb3cc9aea597f4b674ea4ec90f0deb8dcff23f4"
     },
     "postprocess.py": {
       "origin": "work/notre-dame-scc-ten-seeds-2026-12-09/postprocess.py",
       "original_sha256": "584091c2ec1ac953675a39b67f989ffd7454257abf05ce20cc885e67125e5e8b",
-      "packaged_sha256": "561ebfffd27ac1d9886b89e401877ff6e761d3a88d7d84e270c603fec299e833"
+      "packaged_sha256": "3b598d10a7dc390f821b3cd947e635e732c9660333eb3c54ecc66fc0956cb718"
     },
     "style.py": {
-      "origin": "work/webbase-2001/plot_webbase.py",
       "original_sha256": "83e39fa805fe2992240da845b22252c210fca69d9e0b87d98e5330266621d881",
-      "packaged_sha256": "4edf090230f305fcb3c2ad32be8b596b64acbee378fce74a41a2d381287a9248"
+      "packaged_sha256": "1cf43d0c056b0dd562f5643dac52ab42ba05f8fce4a19119723b368113230b9d"
     },
     "balanced_residual.py": {
       "origin": "work/notre-dame-preview/build_reference.py",
@@ -49,14 +48,12 @@
   "changes": [
     "local imports and configurable output folders",
     "command-line profiles preserve original seeds, graph and kernels",
-    "postprocessing no longer requires a second local copy of old trajectories to replay-check them",
     "saved tables retain their original provenance and frozen reference uncertainties",
-    "Default saved plot now uses the completed ten-seed experiment with burn100000/end200000; the former five-seed comparison remains explicitly selectable."
+    "Figure 4 plots RMS L1 errors from the ten-seed experiment with 100000 burn-in and 200000 total iterations."
   ],
   "saved_results": {
     "default_profile": "ten-seeds",
     "completed_archive": "saved/ten-seeds",
-    "former_comparison": "saved/paper-five-seeds",
     "provenance": "saved/ten-seeds/provenance.json",
     "validation": "saved/ten-seeds/verification.json"
   }

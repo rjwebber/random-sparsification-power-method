@@ -31,7 +31,6 @@ STYLES = {
     "random_avg": dict(color=IBM["yellow"], linestyle="-", marker="D", label="Randomized\n+ averaging"),
     "baseline": dict(color=IBM["magenta"], linestyle="--", marker=None, label="Best $m$-sparse"),
 }
-LABELS = {0: r"$\ell^2$ error", 1: "Total variation", 2: "Magnetization error"}
 
 
 def set_style():
@@ -48,8 +47,7 @@ def set_style():
     })
 
 
-def load_model(name, draft, folder=None):
-    folder = ROOT / "data" / name if folder is None else Path(folder)
+def load_model(folder):
     cfg = json.loads((folder / "config.json").read_text())
     checkpoints = np.load(folder / "checkpoints.npy")
     target = np.load(folder / "target.npy")
@@ -60,7 +58,7 @@ def load_model(name, draft, folder=None):
         runs[m] = {}
         counts[str(m)] = {}
         for method in ["deterministic", "random"]:
-            expected = cfg["runs"] if method == "random" or name == "ising" else 1
+            expected = cfg["runs"]
             arrays = []
             for run in range(expected):
                 path = folder / f"m{m}_r{run}_{method}.npz"
@@ -81,11 +79,11 @@ def load_model(name, draft, folder=None):
                     missing.append(f"{path.name}: {error}")
             runs[m][method] = np.stack(arrays) if arrays else np.empty((0, len(checkpoints), 2, 3))
             counts[str(m)][method] = dict(loaded=len(arrays), expected=expected)
-    if missing and not draft:
+    if missing:
         examples = "\n".join(missing[:8])
-        raise RuntimeError(f"{name}: {len(missing)} missing or invalid runs. Use --draft only for previews.\n{examples}")
-    return dict(name=name, cfg=cfg, checkpoints=checkpoints, target=target,
-                runs=runs, counts=counts, incomplete=bool(missing))
+        raise RuntimeError(f"Ising: {len(missing)} missing or invalid runs.\n{examples}")
+    return dict(name="ising", cfg=cfg, checkpoints=checkpoints, target=target,
+                runs=runs, counts=counts)
 
 
 def tail_baselines(target):
@@ -95,16 +93,17 @@ def tail_baselines(target):
     m = np.arange(len(target) + 1, dtype=float)
     probability_l2 = np.full(len(m), np.nan)
     probability_l2[1:] = np.sqrt(tail_sq[1:] + tail_mass[1:] ** 2 / m[1:])
-    return dict(l2=probability_l2, tv=tail_mass,
-                unconstrained_l2=np.sqrt(tail_sq), entries=descending)
+    return dict(l2=probability_l2, tv=tail_mass)
 
 
-def stats(values):
+def stats(values, *, rms=False):
     if len(values) == 0:
         shape = values.shape[1:]
         return np.full(shape, np.nan), np.full(shape, np.nan), np.full(shape, np.nan)
     with warnings.catch_warnings():
         warnings.simplefilter("ignore", RuntimeWarning)
+        if rms:
+            return np.sqrt(np.nanmean(np.square(values), axis=0)), None, None
         mean = np.nanmean(values, axis=0)
         lo, hi = np.nanquantile(values, [.2, .8], axis=0)
     return mean, lo, hi
@@ -116,13 +115,13 @@ def positive(values):
     return result
 
 
-def draw_curve(ax, x, values, key, markers, band=True):
-    mean, lo, hi = stats(values)
+def draw_curve(ax, x, values, key, markers, *, rms=False):
+    center, lo, hi = stats(values, rms=rms)
     style = STYLES[key]
-    ax.plot(x, positive(mean), color=style["color"], linestyle=style["linestyle"],
+    ax.plot(x, positive(center), color=style["color"], linestyle=style["linestyle"],
             marker=style["marker"] if markers else None, markevery=None if markers else 12,
             markeredgewidth=.4, markeredgecolor="white", zorder=4)
-    if band and len(values) >= 2:
+    if not rms and len(values) >= 2:
         ax.fill_between(x, positive(lo), positive(hi), color=style["color"], alpha=.12,
                         linewidth=0, zorder=1)
 
@@ -196,29 +195,27 @@ def main_comparison_layout(axes):
     return legend_left, (bottom + top) / 2
 
 
-def plot_budget(ax, model, metric, scale=1.):
+def plot_budget(ax, model, metric, scale=1., *, rms=False):
     grid = np.array(model["cfg"]["mgrid"])
     for method in ["deterministic", "random"]:
         # A missing run at one budget must not change the meaning of the
         # ensemble at a different budget. Aggregate each budget independently.
         for average in [False, True]:
-            means, lows, highs, sizes = [], [], [], []
+            centers, lows, highs, sizes = [], [], [], []
             for m in grid:
                 values = model["runs"][int(m)][method][:, -1, int(average), metric]
                 if scale != 1.:
                     values = scale * values
                 sizes.append(len(values))
-                if len(values):
-                    means.append(np.mean(values))
-                    lows.append(np.quantile(values, .2))
-                    highs.append(np.quantile(values, .8))
-                else:
-                    means.append(np.nan); lows.append(np.nan); highs.append(np.nan)
+                center, lo, hi = stats(values, rms=rms)
+                centers.append(center)
+                lows.append(lo)
+                highs.append(hi)
             key = method + ("_avg" if average else "")
             style = STYLES[key]
-            ax.plot(grid, positive(means), color=style["color"], linestyle=style["linestyle"],
+            ax.plot(grid, positive(centers), color=style["color"], linestyle=style["linestyle"],
                     marker=style["marker"], markeredgewidth=.4, markeredgecolor="white", zorder=4)
-            if max(sizes, default=0) >= 2:
+            if not rms and max(sizes, default=0) >= 2:
                 ax.fill_between(grid, positive(lows), positive(highs), color=style["color"],
                                 alpha=.12, linewidth=0, zorder=1)
     if metric in [0, 1]:
@@ -229,7 +226,7 @@ def plot_budget(ax, model, metric, scale=1.):
     ax.set_xlim(grid[0] / 1.12, grid[-1] * 1.12)
 
 
-def plot_time(ax, model, metric, scale=1.):
+def plot_time(ax, model, metric, scale=1., *, rms=False):
     m = model["cfg"]["time_m"]
     if m not in model["runs"]:
         raise ValueError(f"time budget {m} is not in {model['name']}'s configured mgrid")
@@ -239,7 +236,7 @@ def plot_time(ax, model, metric, scale=1.):
             data = model["runs"][m][method][:, :, int(average), metric]
             if scale != 1.:
                 data = scale * data
-            draw_curve(ax, steps, data, method + ("_avg" if average else ""), markers=False)
+            draw_curve(ax, steps, data, method + ("_avg" if average else ""), markers=False, rms=rms)
     if metric in [0, 1]:
         baseline = tail_baselines(model["target"])["l2" if metric == 0 else "tv"][m]
         if scale != 1.:
@@ -257,9 +254,6 @@ def plot_time(ax, model, metric, scale=1.):
 
 
 def save_figure(fig, name, models, output, manifest):
-    incomplete = any(model["incomplete"] for model in models)
-    if incomplete:
-        fig.text(.5, .975, "DRAFT - incomplete runs", ha="center", va="top", fontsize=BODY_TEXT_SIZE, color="#9C2F20")
     fig.canvas.draw()
     renderer = fig.canvas.get_renderer()
     width, height = fig.canvas.get_width_height()
@@ -286,30 +280,29 @@ def save_figure(fig, name, models, output, manifest):
     fig.savefig(output / f"{name}.png", dpi=300)
     manifest[name] = dict(width_inches=WIDTH, height_inches=fig.get_figheight(),
                           font_points=BODY_TEXT_SIZE, equivalent_tex_font_points=10,
-                          incomplete=incomplete,
+                          incomplete=False,
                           models={model["name"]: model["counts"] for model in models},
                           experiment_configs={model["name"]: model["cfg"] for model in models})
     plt.close(fig)
 
 
-def l1_figures(models, output, manifest, only=None):
-    """Plot full l1 errors: the saved total variation is exactly l1/2."""
-    label = r"$\ell^1$ error"
-    if "ising" in models and (only is None or "ising_l1" in only):
-        model = models["ising"]
-        fig, axes = figure_pair(sharey=False)
-        fig.subplots_adjust(top=.94)
-        plot_budget(axes[0], model, 1, scale=2.)
-        plot_time(axes[1], model, 1, scale=2.)
-        decorate(axes[0], "Sparsity budget $m$", "", True)
-        decorate(axes[1], "Iteration $t$", "", False)
-        axes[0].set_ylabel(label, labelpad=4)
-        legend_anchor = main_comparison_layout(axes)
-        common_legend(fig, labelspacing=.4, loc="center left", anchor=legend_anchor)
-        save_figure(fig, "ising_l1", [model], output, manifest)
-        manifest["ising_l1"]["legend_labelspacing"] = .4
-        manifest["ising_l1"]["layout"] = dict(visible_panel_gap=.045, visible_legend_gap=.045, legend_anchor=legend_anchor, legend_location="center left")
-        manifest["ising_l1"]["error_metric"] = "full l1 = 2 * total variation"
+def l1_figure(model, output, manifest):
+    """Plot root mean squared l1 errors across runs."""
+    fig, axes = figure_pair(sharey=False)
+    fig.subplots_adjust(top=.94)
+    plot_budget(axes[0], model, 1, scale=2., rms=True)
+    plot_time(axes[1], model, 1, scale=2., rms=True)
+    decorate(axes[0], "Sparsity budget $m$", "", True)
+    decorate(axes[1], "Iteration $t$", "", False)
+    axes[0].set_ylabel(r"$\ell^1$ error", labelpad=4)
+    legend_anchor = main_comparison_layout(axes)
+    common_legend(fig, labelspacing=.4, loc="center left", anchor=legend_anchor)
+    save_figure(fig, "ising_l1", [model], output, manifest)
+    manifest["ising_l1"]["legend_labelspacing"] = .4
+    manifest["ising_l1"]["layout"] = dict(visible_panel_gap=.045, visible_legend_gap=.045, legend_anchor=legend_anchor, legend_location="center left")
+    manifest["ising_l1"]["error_metric"] = "full l1 = 2 * total variation"
+    manifest["ising_l1"]["aggregation"] = "root mean square of individual-run errors"
+    manifest["ising_l1"]["percentile_bands"] = False
 
 
 def main():
@@ -319,9 +312,9 @@ def main():
     parser.add_argument("--l2", action="store_true", help="also export the alternative l2 comparison")
     args = parser.parse_args()
     set_style()
-    model = load_model("ising", False, folder=args.data)
+    model = load_model(args.data)
     manifest = {}
-    l1_figures({"ising": model}, args.output, manifest)
+    l1_figure(model, args.output, manifest)
     if args.l2:
         fig, axes = figure_pair(sharey=False)
         fig.subplots_adjust(top=.94)

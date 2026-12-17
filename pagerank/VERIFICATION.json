@@ -11,11 +11,11 @@
     "Sparse product against dense SciPy product for theta=.85/1; max absolute errors3.33e-16/4.34e-19",
     "Eight bitwise interrupted/uninterrupted recovery cases with exact RNG state, first averaged iterate, deadline pause, immutable mismatch rejection",
     "Twelve complete smoke trajectories, independent L1/L2 error rescans, sparse lower bounds, averaging half-window checks, plots",
-    "Saved five-seed L1/L2 figure recreated and visually checked",
     "Frozen references checked by fresh balanced residuals; bounds unchanged",
     "Both stationary reference vectors regenerated from scratch and independently certified",
     "Completed ten-seed archive: all 352 final error rows, 64 complete ensemble groups, 176 trajectories and table checksums validated",
-    "Ten-seed default L1 and L2 plots are pixel-identical to the completed experiment figures; all 96 original first-five trajectory/RNG replay checks recorded as passed"
+    "Figure 4 RMS L1 values and their bounds independently checked from all 64 saved ensemble groups",
+    "The additional mean L2 plot was checked pixel for pixel"
   ],
   "frozen_reference_epsilon": {
     "0.85": 1.685327303387551e-13,
@@ -33,8 +33,8 @@
     "build_references.py": "1f064e62d226ccbf92e8a694ed588f85aa5d2714f21fd9ebcdd519680215d9ef",
     "postprocess.py": "561ebfffd27ac1d9886b89e401877ff6e761d3a88d7d84e270c603fec299e833",
     "plot.py": "8f4a7545e32e2c7369e1c8fb5d1c283b9f6d7d8214ed83bf4a77bf3360f55b94",
-    "plot_support.py": "fae8e6e37d34eee96d7ec24ab53f61e355527715d3d00aa89c1ba60409c11f24",
-    "style.py": "4edf090230f305fcb3c2ad32be8b596b64acbee378fce74a41a2d381287a9248"
+    "plot_support.py": "eaa4db97543384f8b2f05bfd7eb3cc9aea597f4b674ea4ec90f0deb8dcff23f4",
+    "style.py": "1cf43d0c056b0dd562f5643dac52ab42ba05f8fce4a19119723b368113230b9d"
   },
   "completed_ten_seed_summary_included": true,
   "full_ten_seed_raw_checkpoints_included": false,

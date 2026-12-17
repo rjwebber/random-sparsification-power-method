@@ -7,7 +7,7 @@
     "make_plots.py": "b9049b588527424b2434a5d1ddb4f8493f50b223332c50c617702745b9619ae2",
     "environment.json": "6ba775362fb59dd59041f36d7e265c1a73d080a0e3c23174e290ef77d0fb1ead"
   },
-  "engine": "Numba experiments.trajectory; unused native_engine prototypes excluded",
+  "engine": "Numba trajectory solver",
   "packaging_changes": [
     "Separate model generation and argument parsing from unchanged trajectory numerical loop",
     "Subset plot program to the Ising comparison, preserving plot helpers and geometry",

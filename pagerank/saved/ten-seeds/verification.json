@@ -7,8 +7,6 @@
   "burn": 100000,
   "end": 200000,
   "table_bytes_and_hashes_match_completed_run": true,
-  "all_96_recorded_prior_run_replays_passed": true,
-  "machine_specific_paths_removed_from_validation_provenance": true,
   "images": {
     "l1": {
       "shape": [

@@ -1,4 +1,4 @@
-"""Build the four LaTeX drawings using the paper's 10-point type size."""
+"""Build the three LaTeX drawings using the paper's 10-point type size."""
 from pathlib import Path
 import argparse
 import shutil

@@ -20,11 +20,6 @@ This requires no graph download and writes both `notre_dame_scc_l1` and
 It uses the saved, independently rescanned error tables for the completed
 **ten-seed** experiment, with `t_b = 100000` and `t = 200000`.
 All 176 trajectories and 352 final error measurements passed validation.
-The former five-seed comparison remains available for an explicit comparison:
-
-```bash
-python pagerank/plot.py --summary pagerank/saved/paper-five-seeds --output pagerank/output/five-seed-figures
-```
 
 ## Prepare exactly the paper's graph
 
@@ -78,21 +73,16 @@ deadline pause/resume, and rejection of incompatible checkpoints.
 # Paper experiment: ten compression seeds, 100000 burn-in, 200000 total.
 python pagerank/run_experiments.py --profile ten-seeds --workers 6
 python pagerank/postprocess.py --output pagerank/output/ten-seeds
-
-# Former five-seed comparison, retained for comparison.
-python pagerank/run_experiments.py --profile paper-five-seeds --workers 6
-python pagerank/postprocess.py --output pagerank/output/paper-five-seeds
 ```
 
-Both profiles use budgets `8,32,100,320,1000,3200,10000,32000`, the same
-restart, and one deterministic trajectory per matrix and budget. The ten-seed
-profile contains 176 trajectories; the five-seed profile contains 96.
-The average is exactly `x_(t_b+1),...,x_t`; `x_(t_b)` is excluded.
+The paper experiment uses budgets `8,32,100,320,1000,3200,10000,32000`, the
+same restart for both matrices, and one deterministic trajectory per matrix
+and budget. The average includes iterates `x_(t_b+1),...,x_t`.
 
 Compression seeds are
 `20261205 + round(100*theta)*1000003 + 31*m + replicate*100003`, with
-replicates numbered from zero. The first five random seeds agree across the
-profiles. Sparsification is performed after the matrix product. Deterministic
+replicates numbered from zero. Sparsification is performed after the matrix
+product. Deterministic
 compression retains the largest entries and redistributes discarded mass
 uniformly among them. Random compression preserves large entries and uses
 ordered pivotal sampling of the remaining entries; it is not weighted sampling
@@ -138,41 +128,33 @@ equations with ILU/GMRES for `theta=1`, followed by balanced power refinement.
 Rebuilt vectors need not be bitwise identical to the frozen vectors; each
 receives its own independently calculated error bound.
 
-The exact mixing times, **5** and **25758**, are certified separately in the
-[mixing certificate documentation](../mixing/README.md). The older `mixing_time_upper` fields in
-the frozen reference manifests describe the conservative certificate used
-when these vectors were generated; they are not the exact mixing-time claim.
+The reference manifests record the conservative bounds used to certify the
+stationary vectors. The [mixing-time checks](../mixing/README.md) certify the
+exact mixing times of **5** and **25,758**.
 
-Postprocessing saves individual L1 and L2 errors, certified intervals, mean
-errors, 20th/80th percentile bands, approximation baselines and comparisons
+Postprocessing saves individual L1 and L2 errors, certified intervals,
+ensemble summaries, approximation baselines and comparisons
 between the first and second halves of the averaging window. It checks every
 result/snapshot checksum, probability mass and support size, averaging count,
-and the best-sparse lower bound before rendering either metric. L1 is the
-paper's displayed metric. The curves use the IBM palette, 10-point body-sized
-text, centered panel titles and a vertically centered legend on the right.
+and the best-sparse lower bound before rendering either metric. Figure 4 shows
+the root mean square of the L1 errors across replicates. The additional L2
+plot shows mean errors with 20th–80th percentile bands for randomized runs.
+Both plots use the IBM palette, 10-point body-sized text, centered panel
+titles and a vertically centered legend on the right.
 
 ## Included saved results
 
 The remaining initialization bias is checked separately in
 [bias/README.md](bias/README.md). For theta=1 and the actual averaging window,
 the L1 norm of the expected averaged error is below 2.7e-7, uniformly in the
-sparsity budget. This is below one quarter of the smallest plotted mean
+sparsity budget. This is below one quarter of the smallest plotted RMS
 averaged randomized error, but should not be described as zero. It does not
 explain the large separation from deterministic sparsification. This bound
 concerns initialization in the mathematical algorithm, separately from
 stationary-reference uncertainty and floating-point effects.
 
-`saved/ten-seeds` contains the final errors, iteration diagnostics, averaging
-diagnostics, ensemble summaries, sparse baselines, settings and provenance
-for the completed ten-seed experiment. It is the default figure input.
-All 96 terminal-state and RNG-state comparisons with the earlier runs passed
-bit for bit. Changing the averaging window does not change the underlying
-power trajectory. The 100,000 averaged iterates are exactly
-`x_100001,...,x_200000`.
-
-`saved/paper-five-seeds` retains the former five-seed comparison with
-`t_b = 180000`. No large trajectory checkpoint is committed to Git.
-Paths in the saved validation reports are relative provenance labels, not
-runtime dependencies. Saved tables and the packaged references suffice for
-plot generation; complete trajectories can be regenerated with the matching
-experiment profile.
+`saved/ten-seeds` contains the final errors, iteration and averaging
+diagnostics, settings and provenance for the completed ten-seed experiment.
+The plot recomputes the ensemble summaries from the final errors and the
+sparse baselines from the stationary references.
+Each average uses the 100,000 iterates `x_100001,...,x_200000`.

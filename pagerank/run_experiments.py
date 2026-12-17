@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parent
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--profile', choices=['ten-seeds', 'paper-five-seeds', 'smoke'], default='ten-seeds')
+    parser.add_argument('--profile', choices=['ten-seeds', 'smoke'], default='ten-seeds')
     parser.add_argument('--output', type=Path)
     parser.add_argument('--workers', type=int, default=6)
     parser.add_argument('--max-wall-seconds', type=float, default=43200)
@@ -21,9 +21,7 @@ def main():
     output = (args.output or ROOT/'output'/args.profile).resolve()
     env = dict(os.environ, PAGERANK_OUTPUT=str(output), PAGERANK_WORKERS=str(args.workers),
                PAGERANK_MAX_WALL=str(args.max_wall_seconds), PYTHONDONTWRITEBYTECODE='1')
-    if args.profile == 'paper-five-seeds':
-        env.update(PAGERANK_REPLICATES='5', PAGERANK_BURN='180000', PAGERANK_END='200000')
-    elif args.profile == 'smoke':
+    if args.profile == 'smoke':
         env.update(PAGERANK_REPLICATES='2', PAGERANK_BURN='20', PAGERANK_END='60', PAGERANK_GRID='8,32')
     else:
         env.update(PAGERANK_REPLICATES='10', PAGERANK_BURN='100000', PAGERANK_END='200000')

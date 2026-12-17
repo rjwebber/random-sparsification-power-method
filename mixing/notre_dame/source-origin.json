@@ -13,10 +13,6 @@
       "sha256": "146c4d08afdd777242476a4c9d1f8d83daacaac5a84478be9625f379f30ff3cb",
       "bytes": 149457248
     },
-    "landmarks/fast_product.py": {
-      "sha256": "bd37d234c3be236be84f3804dc1fa3e8340c7438f3170e768d7fb81034f323f4",
-      "bytes": 1272
-    },
     "landmarks/forward.py": {
       "sha256": "14c3477e012d41fce04cb3904c838cf0ba04752388d9ba8711445d4fd912b5be",
       "bytes": 2847

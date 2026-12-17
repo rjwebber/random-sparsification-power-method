@@ -16,11 +16,6 @@
       "figure": 5,
       "label": "fig:deterministic_counterexample",
       "drawing_sha256": "fb51352fa221ec986c2169854ba285e1e06836964f57808dacb7c7a350656250"
-    },
-    {
-      "figure": 6,
-      "label": "fig:random_walk",
-      "drawing_sha256": "9f5daed434fde67d26fa94380db8835083cbe1febff8811640bafc22dcfb0de7"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # LaTeX figures
 
-These are the drawing sources for Figures 1, 2, 5, and 6, extracted from the
+These are the drawing sources for Figures 1, 2, and 5, extracted from the
 December 9, 2026 manuscript. They retain the original drawing commands, IBM
 palette, 5.125-inch working width, and 10-point body type. Captions are in the
 paper rather than in these standalone drawings.

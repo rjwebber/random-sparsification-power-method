@@ -1,19 +1,10 @@
 """Shared paper-size IBM figure style."""
-from __future__ import annotations
-
-import argparse
-import csv
-import json
-from pathlib import Path
-
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.lines import Line2D
 from matplotlib.ticker import LogFormatterMathtext, LogLocator, NullFormatter
 import numpy as np
 
-ROOT = Path(__file__).resolve().parent
 WIDTH = 5.125
 FONT = 10 * 72 / 72.27
 COLORS = dict(blue="#648FFF", purple="#785EF0", orange="#FE6100",
@@ -25,28 +16,6 @@ STYLES = {
     "random_average": (COLORS["yellow"], "-", "D", "Randomized\n+ averaging"),
     "baseline": (COLORS["magenta"], "--", None, "Best $m$-sparse"),
 }
-
-
-def read_csv(path):
-    with Path(path).open(newline="") as stream:
-        return list(csv.DictReader(stream))
-
-
-def first(row, *names):
-    for name in names:
-        if name in row and row[name] != "":
-            return row[name]
-    raise KeyError(f"None of {names} in {sorted(row)}")
-
-
-def numeric(row, *names):
-    return float(first(row, *names))
-
-
-def key(row):
-    method = first(row, "method").replace("randomized", "random")
-    estimate = first(row, "estimate").replace("averaged", "average")
-    return method + "_" + estimate
 
 
 def styles():
@@ -71,35 +40,6 @@ def log_band(values):
     # A zero lower certificate extends below the visible log-axis boundary.
     # Keep its polygon rather than dropping the band through a NaN endpoint.
     return np.maximum(values, np.finfo(float).tiny)
-
-
-def curve(ax, xs, groups, name, markers):
-    color, line, marker, _ = STYLES[name]
-    means, lows, highs, counts, mean_lows, mean_highs = [], [], [], [], [], []
-    for x in xs:
-        rows = groups[x]
-        if {int(numeric(r, "seed_index")) for r in rows} != set(range(10)) or len(rows) != 10:
-            raise ValueError(f"Expected each preselected seed exactly once for {name}, x={x}")
-        point = np.array([numeric(r, "l1_error", "l1") for r in rows])
-        lo = np.array([numeric(r, "l1_lower", "lower") for r in rows])
-        hi = np.array([numeric(r, "l1_upper", "upper") for r in rows])
-        valid = np.isfinite(point)
-        if valid.sum() != 10:
-            raise ValueError(f"Expected all 10 seeds for {name}, x={x}; found {valid.sum()}")
-        means.append(point.mean())
-        mean_lows.append(lo.mean())
-        mean_highs.append(hi.mean())
-        lows.append(np.quantile(lo, .2))
-        highs.append(np.quantile(hi, .8))
-        counts.append(int(valid.sum()))
-    ax.plot(xs, positive(means), color=color, linestyle=line,
-            marker=marker if markers else None, markevery=None if markers else 10,
-            markeredgewidth=.4, markeredgecolor="white", zorder=4)
-    ax.fill_between(xs, log_band(lows), log_band(highs), color=color,
-                    alpha=.06, linewidth=0, zorder=1)
-    return dict(x=list(map(float, xs)), mean=means, q20_lower=lows,
-                q80_upper=highs, mean_lower=mean_lows, mean_upper=mean_highs,
-                target_counts=counts)
 
 
 def decorate(ax, xlabel, title):

@@ -18,8 +18,8 @@ The fresh report is written to `pagerank/bias/output/`; the supplied report
 and frozen inputs are left unchanged.
 
 The frozen ordinary-power report includes forward-error and stationary-reference
-allowances at 54 times up to 180000. The exact mixing certificate gives
-half-contraction every 25758 steps. At each time, the script chooses the best
+allowances at 54 times up to 180000. The [exact mixing certificate](../../mixing/notre_dame/source/exact-mixing-certificate.json)
+gives half-contraction every 25758 steps. At each time, the script chooses the best
 propagated point bound, then sums those bounds using exact rational arithmetic.
 The triangle inequality yields
 

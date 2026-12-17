@@ -123,22 +123,18 @@ bound 0.5002354731121132 exceeds one half.
 
 ## Reproduction
 
-Use the Python environment with NumPy, SciPy, and mpmath, for example
-`python`.
-The single command `python verify_all.py` rebuilds every input and checks
-both bounds, then writes the combined `mixing_certificate.json`. A fresh
-run of this complete verifier passed. It runs these components in order,
-with one BLAS thread:
+From the repository root, run `python mixing/verify_ising.py` to check both
+bounds with the frozen inputs. Add `--rebuild` to regenerate the inputs as
+well. The complete verifier runs these components in order with one BLAS
+thread:
 
 1. `spectral_probe.py` constructs the matrices, Gibbs vector, and 24 Ritz modes.
 2. `trace_certificate.py` constructs the spatial orbits and positive trace.
 3. `rounding_validation.py` validates coefficients and the time-630 lower bound.
 4. `certificate_report.py` calculates the time-631 all-pair upper bound.
 
-`crossing_probe.py` is exploratory and is not required by the certificate.
-The two final JSON reports are `rounding_validation.json` and
-`certificate_report.json`. Matrices shared with the experiments are
-`A_ising4.npz`, `S_ising4.npz`, and `stationary.npy`.
+The verifier writes `rounding_validation.json`, `certificate_report.json`,
+and the combined `verification.json` to `mixing/output/ising` by default.
 
 This is a floating-point certificate with explicit conservative error
 budgets and interval validation of the transcendental input coefficients;

@@ -21,9 +21,7 @@ the plotted values and geometry are reproducible.
 
 ## Regenerate the experiments
 
-The numerical engine is the original Numba implementation, not the unused C++
-prototype that appears in the working archive. To rerun all 200 trajectories
-in a new directory:
+To rerun all 200 trajectories in a new directory, run:
 
 ```sh
 python ising/run.py --workers 4 --output ising/regenerated
@@ -75,9 +73,10 @@ Each `data/ising/m*_r*_METHOD.npz` contains:
 - `seed`, `start`, `m`, `stopped`, and `max_mass_error`.
 
 The average at time t is exactly `(x_(t_b+1)+...+x_t)/(t-t_b)` and is undefined
-(NaN) through burn-in. It is not subsequently sparsified. Curves show means
-of individual-run norms; shaded intervals are the 20th and 80th percentiles,
-not confidence intervals. The ell^1 best m-sparse stochastic baseline is
+(NaN) through burn-in. The average uses the full sum without further
+sparsification. The ell^1 curves show the root mean square of the individual
+run errors. The optional ell^2 comparison shows the mean of the individual
+run errors, with shading between the 20th and 80th percentiles. The ell^1 best m-sparse stochastic baseline is
 `2*sum(v_sorted[m:])`; the ell^2 baseline is
 `sqrt(sum(v_sorted[m:]**2)+sum(v_sorted[m:])**2/m)`.
 
@@ -122,20 +121,13 @@ regenerates the reference transition matrix and Gibbs vector:
 python ising/model.py
 ```
 
-The exact mixing-time certificate (631 updates) is packaged separately under
-the repository's certificates material. This experiment README does not treat
-an eigensolver estimate alone as a mixing-time certificate.
+See the [mixing-time checks](../mixing/README.md#ising-exact-mixing-time-631)
+to verify the exact mixing time of 631 updates.
 
 ## Provenance and environment
 
-The numerical trajectory loop and compression algorithm came from
-`work/replot/experiments.py` and `work/replot/compression.py`. Plot helper
-functions came from `work/replot/make_plots.py`. `provenance.json` records
-original source hashes. Packaging changes separate the model builder, runner,
-and plotting entry points and remove the obsolete Twitter experiment branch;
-they do not change the iteration or compression loop.
-
-`original-environment.json` records the environment used for the saved runs
+`provenance.json` records source hashes for the trajectory and compression
+code. `original-environment.json` records the environment used for the saved runs
 (Python 3.11, NumPy 2.4.6, SciPy 1.17.1, Numba 0.65.1, Matplotlib 3.11.0).
 For bitwise archived trajectory replay, use that NumPy/Numba pair and the
 frozen original model, as `verify.py` does. Newly generated model floats may

@@ -27,7 +27,9 @@
       "sha256": "2cc5cf76a9def2ef166396fa10a3d8ddc7ca3fbbda1dd6b68309611f6eb76cb3",
       "bytes": 1906192,
       "origin": "work/notre-dame-scc-ten-seeds-2026-12-09/summary/trajectory_errors.csv"
-    },
+    }
+  },
+  "derived_outputs": {
     "ensemble_summary.csv": {
       "sha256": "c541f25ca8a5f717d28b3394e32906be95a7112582d3393ae81fdb8389df10a7",
       "bytes": 20894,
@@ -44,8 +46,7 @@
     "sha256": "ec427e7d22c87a54ab74fc1712f90d168236a9ecab40f087b1d93f2b734eadd1"
   },
   "quality_packaging_changes": [
-    "Machine-specific workspace prefixes removed from file-location provenance labels.",
-    "Added archive_note and origin_quality_sha256; numerical checks and bounds unchanged."
+    "The packaged report records the numerical checks for the ten-seed experiment."
   ],
   "source_plan": {
     "origin": "work/notre-dame-scc-ten-seeds-2026-12-09/plan.json",

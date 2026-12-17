@@ -16,6 +16,7 @@ import json
 import math
 
 ROOT = Path(__file__).resolve().parent
+MIXING_CERTIFICATE = ROOT.parent.parent / 'mixing/notre_dame/source/exact-mixing-certificate.json'
 
 
 def sha(path):
@@ -30,7 +31,7 @@ def up(value):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--ordinary', type=Path, default=ROOT/'inputs/ordinary-power-status.json')
-    parser.add_argument('--mixing', type=Path, default=ROOT/'inputs/exact-mixing-certificate.json')
+    parser.add_argument('--mixing', type=Path, default=MIXING_CERTIFICATE)
     parser.add_argument('--output', type=Path, default=ROOT/'output/average-bias-certificate.json')
     args = parser.parse_args()
     ordinary = json.loads(args.ordinary.read_text())
